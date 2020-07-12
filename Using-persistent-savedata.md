@@ -5,13 +5,17 @@ This section explains how to enable Persistent Savedata for your plugin and demo
 ### What is persistent savedata?
 When a user enables a plugin in one of their Tweak Lists, an XML element is created inside that Tweak List to store data for the plugin. During Terraria gameplay, the plugin can modify an in-memory copy of that XML element to read and write new savedata. When the user exits Terraria normally (i.e. the Exit button on the main menu), the in-memory copy of the XML is written back into the Tweak List. In this way, a plugin can store and retrieve persistent data between Terraria launches without needing to manage a custom savedata solution.
 
-Persistent data is useful for:
+Persistent savedata is useful for:
 * Storing user preferences, such as the intensity of a configurable speed boost plugin
 * Keeping statistics, like tracking the player's lifetime monster kills
 * Maintaining state information for the plugin between Terraria launches
 
+**NOTE:** To remain consistent with how & when Terraria saves things to disk, persistent savedata is only saved when Terraria closes normally. If the user kills the Terraria process or uses Alt+F4, the on-disk persistent savedata will _not_ be updated.
+
 ### How do I use persistent savedata?
 Enabling persistent savedata is very simple. In your plugin's [`Initialize()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/c85da556-5c9c-cedf-adf0-12bb783cee31.htm) method, set the plugin's [`HasPersistentSavedata`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/ab7470bb-876f-1b4d-8487-d88b112fafeb.htm) property to `true`. When your plugin's [`ConfigurationLoaded()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/abc25f11-9353-165d-c0e8-5caeff20101b.htm) method is called, you can retrieve the persistent savedata from the [`Configuration.Savedata`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/419b8cae-e3d2-3b6f-468c-329f5f725a73.htm) property.
+
+In contrast, if `HasPersistentSavedata` is set to false, your plugin will receive a blank `Configuration.Savedata` element, and any changes you made to that element will not be written back to disk when Terraria closes.
 
 ### Persistent savedata is XML
 To work with persistent savedata, you will use the the ["LINQ to XML"](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/xelement-class-overview) classes in .NET, namely [XElement](https://docs.microsoft.com/en-us/dotnet/api/system.xml.linq.xelement?view=netframework-4.5.2). Your plugin's `Configuration.Savedata` property is an XElement that might look something like this:
@@ -41,7 +45,7 @@ With Terraria Tweaker 2, you can inspect and modify the persistent savedata stor
 ## Crash course for using `XElement`
 Every XML node in an XML tree is an `XElement` that you can manipulate.
 
-`XElement` has many members, but these the 6 members that you will most commonly use: (probably)
+`XElement` has many members, but these the 6 members that you will (probably) commonly use:
 * `XElement.Value`
   * Gets or sets the string value that is inside this `XElement`
   * **Use this for "dead-end" `XElement`s that have plain data inside them.**
@@ -56,7 +60,7 @@ you can supply a string that will be converted to an `XName`.
   * **Use this on `XElement`s that constitute a list or dictionary of other `XElement`s.**
 * `XElement.Add(object content)`
   * Adds the provided object to the calling `XElement`'s children. Typically used to put more `XElement`s inside the calling `XElement`.
-  * **Use this to add new `XElement`s to another `XElement` that constitutes a list or dictionary of other `XElement`s.****
+  * **Use this to add new `XElement`s to another `XElement` that constitutes a list or dictionary of other `XElement`s.**
 * `XElement.SetAttributeValue(string name, object value)`
   * Sets the value of the attribute specified by name for the calling `XElement`. Will create a new attribute if it does not exist.
   * The `name` parameter is actually an [`XName`](https://docs.microsoft.com/en-us/dotnet/api/system.xml.linq.xname?view=netframework-4.5.2), but 
@@ -68,6 +72,8 @@ you can supply a string that will be converted to an `XName`.
   * The `name` parameter is actually an [`XName`](https://docs.microsoft.com/en-us/dotnet/api/system.xml.linq.xname?view=netframework-4.5.2), but 
 you can supply a string that will be converted to an `XName`.
   * **Use this to check for the existence of an attribute and then retrieve its value (using `XAttribute.Value`).**
+
+* Another useful XML class is the [`XComment`](https://docs.microsoft.com/en-us/dotnet/api/system.xml.linq.xcomment?view=netframework-4.5.2), which allows you to create XML comments `<!--like this-->`. You can add `XComments` to any `XElement` using `XElement.Add(XComment)`.
 
 ### Example usage
 This code will generate some XML:
@@ -153,7 +159,7 @@ void SafelyLoadXML()
 
 ***
 
-### Full example with persistent savedata
+### Full plugin example with persistent savedata
 The [PersistentSavedataDemo]() example plugin is a complete demo of how to use persistent savedata in a meaningful way.
 
 ***
