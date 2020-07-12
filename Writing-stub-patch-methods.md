@@ -13,7 +13,7 @@ TTPlugins only uses a subset of Harmony's features which includes prefix patches
 
 ***
 
-### Patch method checklist
+## Patch method checklist
 Actually changing Terraria's code requires two things:
 1. A `static` stub patch method somewhere in your plugin's class
 2. Calling [`CreateHPatchOperation()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4b535c4a-b401-ebdb-f226-059cf7226a20.htm) on your plugin to tell the plugin framework what you want to patch and how you want to patch it.
@@ -165,7 +165,7 @@ public static void CanAcceptItemIntoInventory_MyPostfixPatch(ref bool __result)
 
 ***
 
-### Defining patch operations
+## Defining patch operations
 Creating a stub patch method is only half of the recipe. You must also use one of the [`CreateHPatchOperation()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4b535c4a-b401-ebdb-f226-059cf7226a20.htm) overloads to tell the plugin framework how you want to apply your stub patch method. If you want to look at all the overloads, you can [view them here](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4b535c4a-b401-ebdb-f226-059cf7226a20.htm). Otherwise, you can simply use the most convenient overload that will work in 99% of all situations:
 
 ```C#
