@@ -7,7 +7,7 @@ This wiki is intended for plugin authors and explains how to write your own plug
 ***
 
 ### ◆ Main Topics
-These articles cover the process for creating typical plugins in rather complete detail. For a less information-dense version of this information, take a look at the video tutorials.
+These articles cover the process for creating typical plugins in rather complete detail. If you're just getting started and want a less information-dense version of this information, take a look at the video tutorials.
 * [Creating a new blank plugin](https://github.com/TiberiumFusion/TTPlugins/wiki/Creating-a-new-blank-plugin)
 * [Plugin class structure](https://github.com/TiberiumFusion/TTPlugins/wiki/Plugin-class-structure)
 * [Writing stub patch methods](https://github.com/TiberiumFusion/TTPlugins/wiki/Writing-stub-patch-methods)
