@@ -2,10 +2,10 @@ This section provides an overview of [`HPlugin`](https://www.tiberiumfusion.com/
 
 ***
 
-### Instance and static components
-Plugins have both instance and static components. The self-management side of your plugin that tells the plugin framework how to patch it in (essentially everything it inherits from its base type) is bound to the plugin's instance. The dynamic patch side of your plugin (the patch code that will be executing inside Terraria's "context") must be static and thus will be unaware of your plugin's instance.
+### Static and instance components
+Plugins have both static and instance components. The static side of your plugin is the group of static patch method(s) that are applied to Terraria. The instance side of your plugin is everything it inherits from its base type, which is the self-management code that tells the plugin framework how to apply the plugin's static patch methods.
 
-**This means that any communication between the self-management code and the dynamic patch code in your plugin must occur via statics**. For example, if one of your patch methods needs to read from your plugin's persistent savedata, you must make the value of the savedata available via a static field or property in your plugin class, or make your plugin's instance visible via a static field or property.
+**This means that any communication between the instance-bound self-management code and the static patch code must occur via statics**. For example, if one of your patch methods needs to read from your plugin's persistent savedata, you must make the value of the savedata available via a static field or property in your plugin class, or make your plugin's instance visible via a static field or property. Only one instance of your plugin will be created by the plugin framework, so you can define a singleton to expose your plugin instance to its static patch methods.
 
 ***
 
@@ -78,7 +78,7 @@ public override void ConfigurationLoaded(bool successfulConfigLoadFromDisk)
 }
 ```
 
-**NOTE:** For precompiled plugins with embedded assembly resources, `ConfigurationLoaded()` is good place to load embedded resources using the [`GetPluginAssemblyResourceBytes()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/62250630-4657-5497-1ffb-c0c609ac4a3e.htm) method.
+**NOTE:** For precompiled plugins with embedded assembly resources, `ConfigurationLoaded()` is good place to load embedded resources using the [`GetPluginAssemblyResourceBytes()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/62250630-4657-5497-1ffb-c0c609ac4a3e.htm) method. Refer to the _Asset Handling_ section of the (Helper methods)[] article for more info.
 
 ### _Method_ [`PrePatch()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/aa2f948e-71a2-5567-7b2e-6c3bb6894432.htmm)
 This is a virtual method which is called immediately before the plugin framework performs any patch operations that your plugin has defined. For more information on patch operations, please refer to the article [Writing stub patch methods](https://github.com/TiberiumFusion/TTPlugins/wiki/Writing-stub-patch-methods). **Your plugin should override `PrePatch()` to define its patch operations using the various [`CreateHPatchOperation()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4b535c4a-b401-ebdb-f226-059cf7226a20.htm) overloads.**
