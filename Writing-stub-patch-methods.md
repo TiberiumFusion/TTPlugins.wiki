@@ -2,6 +2,17 @@ This section explains how to create stub patch methods & define patch operations
 
 ***
 
+### Harmony
+TTPlugins uses [Harmony 2.0](https://github.com/pardeike/Harmony/) for dynamic patching. As such, when you write a patch method for you plugin, you are actually writing a Harmony stub method. Understanding how to write stub methods for Harmony is best explained by the [Harmony 2.0 wiki](https://harmony.pardeike.net/articles/patching.html). Specifically, these pages:
+* [Patching](https://harmony.pardeike.net/articles/patching.html)
+* [Prefix Methods](https://harmony.pardeike.net/articles/patching-prefix.html)
+* [Postfix Methods](https://harmony.pardeike.net/articles/patching-postfix.html)
+* [Injections](https://harmony.pardeike.net/articles/patching-injections.html)
+
+TTPlugins only uses a subset of Harmony's features which includes prefix patches, postfix patches, and all variable injection options. Transpilers, finalizers, and prepare methods are currently not available in TTPlugins.
+
+***
+
 ### Patch method checklist
 Actually changing Terraria's code requires two things:
 1. A `static` stub patch method somewhere in your plugin's class
@@ -11,20 +22,8 @@ This long article covers both. Make sure you scroll all the way to the bottom to
 
 ***
 
-### Harmony
-TTPlugins uses [Harmony 2.0](https://github.com/pardeike/Harmony/) for dynamic patching. As such, when you write a patch method for you plugin, you are actually writing a Harmony stub method. Understanding how to write stub methods for Harmony is best explained by the [Harmony 2.0 wiki](https://harmony.pardeike.net/articles/patching.html). Specifically, these pages:
-* [Patching](https://harmony.pardeike.net/articles/patching.html)
-* [Prefix Methods](https://harmony.pardeike.net/articles/patching-prefix.html)
-* [Postfix Methods](https://harmony.pardeike.net/articles/patching-postfix.html)
-* [Injections](https://harmony.pardeike.net/articles/patching-injections.html)
-
-The Harmony wiki is quite concise and straightforward, and won't take much time to read. If you prefer a shorter read, however, this article will explain the patching concepts in greater brevity.
-
-TTPlugins only uses a subset of Harmony's features which includes prefix patches, postfix patches, and all variable injection options. Transpilers, finalizers, and prepare methods are currently not available in TTPlugins.
-
-
 ### What is a stub patch method?
-Stub patch methods are methods of custom code which will be either prepended (prefixed) or appended (postfixed) onto existing methods inside Terraria.
+Stub patch methods are methods of custom code which will be either prepended (prefixed) or appended (postfixed) onto existing methods inside Terraria. To get some custom code to execute inside Terraria, you write a stub patch method in your plugin and use `CreateHPatchOperation()` to tell the plugin framework where you want to patch in your patch method.
 
 **IMPORTANT:** All stub patch methods must be `static`!
 
@@ -183,7 +182,7 @@ protected void CreateHPatchOperation(
 * `targetMethodName` - The name of the target method. Example: `"UpdateEquips"`.
 * `stubMethodName` - The name of the static stub patch method inside your plugin's class. Example: `"UpdateEquips_MyPrefixPatch"`.
 * `patchLocation` - Either `HPatchLocation.Prefix` or `HPatchLocation.Postfix`.
-* `patchPriority` - Optional. Can be used to order multiple patches on the target method. See [the Harmony Wiki](https://harmony.pardeike.net/articles/priorities.html)
+* `patchPriority` - Optional parameter. Can be used to order multiple patches on the target method. See [the Harmony Wiki](https://harmony.pardeike.net/articles/priorities.html) for more information.
 
 Each time you call `CreateHPatchOperation()`, you are defining a single patch operation for the plugin framework to perform. The best place to create your patch operations is in your plugin's [`PrePatch()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/aa2f948e-71a2-5567-7b2e-6c3bb6894432.htm) method.
 
