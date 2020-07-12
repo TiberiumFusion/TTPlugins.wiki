@@ -2,3 +2,4 @@
 <br/>[Creating a new blank plugin](https://github.com/TiberiumFusion/TTPlugins/wiki/Creating-a-new-blank-plugin)
 <br/>[Plugin class structure](https://github.com/TiberiumFusion/TTPlugins/wiki/Plugin-class-structure)
 <br/>[Writing stub patch methods](https://github.com/TiberiumFusion/TTPlugins/wiki/Writing-stub-patch-methods)
+<br/>[Using persistent savedata](https://github.com/TiberiumFusion/TTPlugins/wiki/Using-persistent-savedata)
