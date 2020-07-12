@@ -3,3 +3,5 @@
 <br/>[Plugin class structure](https://github.com/TiberiumFusion/TTPlugins/wiki/Plugin-class-structure)
 <br/>[Writing stub patch methods](https://github.com/TiberiumFusion/TTPlugins/wiki/Writing-stub-patch-methods)
 <br/>[Using persistent savedata](https://github.com/TiberiumFusion/TTPlugins/wiki/Using-persistent-savedata)
+<br/>[Helper methods](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods)
+<br/>  [Top-level helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods---Top-level-helpers)
