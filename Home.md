@@ -7,7 +7,7 @@ This wiki is intended for plugin authors and explains how to write your own plug
 ***
 
 ### ◆ Main Topics
-* Creating a new plugin
+* [Creating a new plugin](https://github.com/TiberiumFusion/TTPlugins/wiki/Creating-a-new-plugin)
 * Plugin class structure
 * Writing stub patch methods
 * Security level compliance
