@@ -218,4 +218,4 @@ To better understand how to write patch methods and define patch operations, tak
 ***
 
 ## Next
-Read the [Using persistent savedata]() article to learn how to enable and use persistent savedata in your plugin.
+Read the [Using persistent savedata](https://github.com/TiberiumFusion/TTPlugins/wiki/Using-persistent-savedata) article to learn how to enable and use persistent savedata in your plugin.
