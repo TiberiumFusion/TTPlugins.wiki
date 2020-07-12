@@ -13,6 +13,7 @@ This wiki is intended for plugin authors and explains how to write your own plug
 * Security level compliance
 * Persistent savedata
 * Helper methods
+* Diagnosing errors & debugging
 
 ### ◆ Advanced Topics
 * Precompiling your plugin (+ pitfalls)
