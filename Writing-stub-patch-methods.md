@@ -125,7 +125,7 @@ public static void Update_MyPrefixPatch(Terraria.Player __instance)
 	__instance.statDefense += 100;
 }
 ```
-Using `__instance`, our patch method can access the method caller and add 100 to its `statDefense` field.
+Using `__instance`, our patch method can access the method caller and add 100 to its public `statDefense` field.
 
 ### Accessing private instance fields
 By adding a parameter with 3 underscores to your parameter, you can access private fields on the instance that is calling the original method. For example, if we add `___myPrivateField` to our patch method, we can access the instance field named `myPrivateField`. If the field type is a pass by value type (such as `int` or `string`) and you want to modify the field, you must add `ref` to the parameter.
@@ -209,7 +209,7 @@ Depending on the kind of functionality you want your plugin to achieve, you will
 
 To inspect the Terraria code, you can use a disassembly tool like [ILSpy](https://github.com/icsharpcode/ILSpy/) or a simpler reflector like the Visual Studio object browser.
 
-Getting familiar with the structure of Terraria can be a slow process and cannot be avoided. However, to help speed up the process, you can refer to the [Useful patch targets]() article, which provides a list of methods that are good spots for a variety of patches.
+Getting familiar with the structure of Terraria can be a slow process and cannot be avoided. However, to help speed things up, you can refer to the [Useful patch targets]() article, which provides a list of methods that are good spots for a variety of patches.
 
 ***
 
