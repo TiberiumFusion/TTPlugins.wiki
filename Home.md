@@ -11,6 +11,7 @@ This wiki is intended for plugin authors and explains how to write your own plug
 * Plugin class structure
 * Writing stub patch methods
 * Security level compliance
+* Persistent savedata
 * Helper methods
 
 ### ◆ Advanced Topics
