@@ -38,7 +38,7 @@ These articles cover the process for creating typical plugins in rather complete
 ***
 
 ### Technical reference
-MSDN-style docs for TTPlugins can be found [here](https://www.tiberiumfusion.com/product/ttplugins/reference/html/432f1745-05bc-1912-8400-537f02fafa44.htm). Be warned, the descriptions & remarks are pretty sparse, so this information may only be useful for understanding code layout and finding specific functions.
+MSDN-style technical docs for TTPlugins can be found [here](https://www.tiberiumfusion.com/product/ttplugins/reference/html/432f1745-05bc-1912-8400-537f02fafa44.htm). Be warned, the descriptions & remarks are pretty sparse, so this information may only be useful for understanding code layout and finding specific functions.
 
 ***
 
