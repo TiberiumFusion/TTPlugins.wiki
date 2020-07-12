@@ -4,6 +4,8 @@
 
 These helpers are located directly in the [`HHelpers`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/1dffc343-7d20-41a3-421a-6f02aa2332c6.htm) class and are mostly methods which use Reflection to find, access, and manipulate types & members in a way that is compliant with all plugin security levels.
 
+**All helper methods are `static`.**
+
 ***
 
 ### _Method_ `bool`[`TryGetTerrariaType`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/09258bdd-fd56-8e0c-a44e-09168a491083.htm)`(string typeFullName, out Type result)`
