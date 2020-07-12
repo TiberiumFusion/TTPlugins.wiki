@@ -34,4 +34,4 @@ If you don't want to use Terraria Tweaker 2, you can download the plugin templat
 ***
 
 ## Next
-Read the [Plugin class structure]() article to understand the structure of your new plugin.
+Read the [Plugin class structure](https://github.com/TiberiumFusion/TTPlugins/wiki/Plugin-class-structure) article to understand the structure of your new plugin.
