@@ -1,4 +1,4 @@
-This section explains how to create a new plugin in Terraria Tweaker 2 using the default plugin template and new plugin wizard.
+This section explains how to create a new, blank plugin in Terraria Tweaker 2 using the default plugin template and new plugin wizard.
 
 If you don't want to use Terraria Tweaker 2, you can download the plugin template from [here](https://github.com/TiberiumFusion/TTPlugins/blob/master/Resources/PluginTemplate.cs).
 
