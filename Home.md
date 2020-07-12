@@ -1,0 +1,41 @@
+## TTPlugins Wiki
+
+TTPlugins is the usercode plugin framework for [Terraria Tweaker 2](https://forums.terraria.org/index.php?threads/59796/). For a complete overview, please see the [README](https://github.com/TiberiumFusion/TTPlugins/blob/master/README.md).
+
+This wiki is intended for plugin authors and explains how to write your own plugins. Example plugins, video tutorials, and reference material are all provided here.
+
+***
+
+### ◆ Main Topics
+* Creating a new plugin & plugin class structure
+* Writing stub patch methods
+* Security level compliance
+* Helper methods
+
+### ◆ Advanced Topics
+* Precompiling your plugin (+ pitfalls)
+* Embedding assets in your plugin
+
+### ◆ Example Plugins
+* [SinglePatchDemo](https://github.com/TiberiumFusion/TTPlugins/blob/master/ExamplePlugins/Simple/SinglePatchDemo.cs)
+  * A basic plugin that increases player speed.
+* [PrecompiledPluginDemo](https://github.com/TiberiumFusion/TTPlugins/tree/master/ExamplePlugins/Simple/PrecompiledPluginDemo)
+  * A basic plugin that increases player defense. This plugin is part of a Visual Studio project that demonstrates how to precompile plugins.
+* [CompleteWeaponDemo](https://github.com/TiberiumFusion/TTPlugins/tree/master/ExamplePlugins/Advanced/CompleteWeaponDemo)
+  * An advanced plugin that adds a new weapon (+ projectile) to Terraria, using embedded assembly resources. This plugin is precompiled with a Visual Studio project.
+
+### ◆ Video Tutorials
+* How to create your first plugin from start to finish
+* How to add persistent savedata to your plugin
+* How to convert a TerrariaPatcher plugin (featuring HomingBullets)
+* How to precompile your plugin with Visual Studio
+
+***
+
+### Technical reference
+MSDN-style docs for TTPlugins can be found [here](https://www.tiberiumfusion.com/product/ttplugins/reference/html/432f1745-05bc-1912-8400-537f02fafa44.htm). Be warned, the descriptions & remarks are pretty sparse, so this information may only be useful for understanding code layout and finding specific functions.
+
+***
+
+### Questions?
+If you have a technical question about writing plugins or TTPlugins in general **that isn't answered in this Wiki**, please [start a conversation with me on TCF](https://forums.terraria.org/index.php?conversations/add&to=TiberiumFusion) or post in the [Terraria Tweaker 2 thread](https://forums.terraria.org/index.php?threads/59796/).
