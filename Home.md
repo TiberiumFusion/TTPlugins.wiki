@@ -14,8 +14,8 @@ These articles cover the process for creating typical plugins in rather complete
 * [Writing stub patch methods](https://github.com/TiberiumFusion/TTPlugins/wiki/Writing-stub-patch-methods)
 * [Using persistent savedata](https://github.com/TiberiumFusion/TTPlugins/wiki/Using-persistent-savedata)
 * [Helper methods](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods)
-  * [Top-level helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods---Top-level-helpers)
-  * [`AssetHandling` helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods---AssetHandling-helpers)
+  * [Top-level helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-Top-level-helpers)
+  * [`AssetHandling` helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-AssetHandling-helpers)
 * Security level compliance
 * Diagnosing errors & debugging
 * Useful patch targets
