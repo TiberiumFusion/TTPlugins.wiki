@@ -1,0 +1,21 @@
+This section outlines the static helpers in [`HHelpers`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/1dffc343-7d20-41a3-421a-6f02aa2332c6.htm) that are available to all plugins. Using helpers can simplify your code and improve compliance with [plugin security levels]().
+
+**This section only provides a brief overview of each helper and demonstrates how to practically use them.**
+<br/>For complete technical information on a helper, click on its name to visit the TTPlugins technical reference site.
+
+***
+
+## Subsections
+The `HHelpers` class is split into several sections (using nested classes) to improve organization. They are as follows:
+* [Top-level helpers]() - These are mostly methods which use Reflection to find, access, and manipulate types & members.
+* [`AssetHandling` helpers]() - These deal with XNA assets, such as `Texture2D`.
+* [`StringDrawing` helpers]() - These assist in drawing text with ReLogic's subclassed `DynamicSpriteFont`s.
+* [`InputReading` helpers]() - These get information about the local player's input, such what `Keys` are currently held.
+* [`UIState` helpers]() - These provide information about how the local player is currently interacting with the ingame gui.
+
+**Click on a section to view its individual reference page.**
+
+***
+
+## Next
+Read the [Security level compliance]() article to learn about plugin Security Levels and how to make your plugin compliant with them.
