@@ -11,7 +11,7 @@ These articles cover the process for creating typical plugins in rather complete
 * [Creating a new blank plugin](https://github.com/TiberiumFusion/TTPlugins/wiki/Creating-a-new-blank-plugin)
 * [Plugin class structure](https://github.com/TiberiumFusion/TTPlugins/wiki/Plugin-class-structure)
 * [Writing stub patch methods](https://github.com/TiberiumFusion/TTPlugins/wiki/Writing-stub-patch-methods)
-* Persistent savedata
+* Using persistent savedata
 * Helper methods
 * Security level compliance
 * Diagnosing errors & debugging
