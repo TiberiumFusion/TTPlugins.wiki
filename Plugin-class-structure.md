@@ -106,4 +106,4 @@ The plugin framework uses the following process:
 ***
 
 ## Next
-Read the [Writing stub patch methods]() article to learn how to write stub patch methods and define patch operations.
+Read the [Writing stub patch methods](https://github.com/TiberiumFusion/TTPlugins/wiki/Writing-stub-patch-methods) article to learn how to write stub patch methods and define patch operations.
