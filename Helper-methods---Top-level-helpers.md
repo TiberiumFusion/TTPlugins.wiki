@@ -1,0 +1,90 @@
+***
+
+## ◆ Top-level helpers
+
+### _Method_ `bool`[`TryGetTerrariaType`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/09258bdd-fd56-8e0c-a44e-09168a491083.htm)`(string typeFullName, out Type result)`
+Retrieves the `Type` inside the Terraria assembly with the specified full name. If the `Type` was found, it is assigned to `result` and the method returns `true`. If the `Type` was not found, `result` is set to `null` and the method returns `false`.
+
+Example usage:
+```C#
+Type typePlayer = null;
+bool wasFound = HHelpers.TryGetTerrariaType("Terraria.Player", out typePlayer);
+```
+
+### _Method_ `bool`[`TryGetReLogicType`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/f00786eb-13c2-8a2a-9f49-17c005e602ca.htm)`(string typeFullName, out Type result)`
+Retrieves the `Type` inside the proprietary ReLogic assembly with the specified full name. If the `Type` was found, it is assigned to `result` and the method returns `true`. If the `Type` was not found, `result` is set to `null` and the method returns `false`.
+
+Example usage:
+```C#
+Type typeDynamicSpriteFont = null;
+bool wasFound = HHelpers.TryGetReLogicType("ReLogic.Graphics.DynamicSpriteFont", out typeDynamicSpriteFont);
+```
+
+### _Method_ `bool`[`TryGetXNAType`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/5a9d8dfd-382f-7154-c645-411ffb15d4e0.htm)`(string typeFullName, out Type result)`
+Retrieves the `Type` inside the any of the loaded XNA assemblies with the specified full name. If the `Type` was found, it is assigned to `result` and the method returns `true`. If the `Type` was not found, `result` is set to `null` and the method returns `false`.
+
+Example usage:
+```C#
+Type typeVector4 = null;
+bool wasFound = HHelpers.TryGetXNAType("Microsoft.Xna.Framework.Vector4", out typeVector4);
+```
+
+### _Method_ `bool`[`IsTypeInTerrariaAssembly`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/a2719cd5-5419-2df7-730b-a355d67cb5b8.htm)`(Type type)`
+Checks if the specified `Type` is declared inside the Terraria assembly. Returns `true` or `false`.
+
+Example usage:
+```C#
+HHelpers.IsTypeInTerrariaAssembly(typeof(Terraria.Player)); // true
+```
+
+### _Method_ `bool`[`IsTypeInReLogicAssembly`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/c827d108-3fb5-9baa-48d3-d29701619496.htm)`(Type type)`
+Checks if the specified `Type` is declared inside the proprietary ReLogic assembly. Returns `true` or `false`.
+
+Example usage:
+```C#
+HHelpers.IsTypeInReLogicAssembly(typeof(ReLogic.Graphics.DynamicSpriteFont)); // true
+```
+
+### _Method_ `bool`[`IsTypeInAnyXNAAssembly`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/8d5be1e6-e8f4-b123-7cd8-aca0565923b1.htm)`(Type type)`
+Checks if the specified `Type` is declared inside any of the loaded XNA assemblies. Returns `true` or `false`.
+
+Example usage:
+```C#
+HHelpers.IsTypeInAnyXNAAssembly(typeof(Microsoft.Xna.Framework.Vector4)); // true
+```
+
+### _Method_ `object`[`ActivateInstanceUsingFirstConstructor`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/490a9b8a-9e3b-1722-fc93-cdfc6a121882.htm)`(Type type, object[] ctorParams = null)`
+Creates and returns an instance of the specified `Type` using the first found constructor. If the specified `Type` is not in the Terraria, ReLogic, or XNA assemblies, an exception is thrown. The `ctorParams` parameter is optional and allows you to supply parameters for the constructor via an `object[]`. Parameter count, order, and type must _exactly_ match the constructor's parameters. This method is particularly useful for instantiating types that have a non-public constructor.
+
+Example usage:
+```C#
+var localizedText = HHelpers.ActivateInstanceUsingFirstConstructor("Terraria.Localization.LocalizedText", new object[] { "ItemName_001", "I am an item." });
+```
+
+### _Method_ `object`[`GetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/62467cd0-4459-d4d6-7820-ad30c282e7a1.htm)`(string fieldName, object sourceObject)`
+Gets the value of the field specified by `fieldName` belonging to the provided `sourceObject` using Reflection. If the type of `sourceObject` is not defined in the Terraria, ReLogic, or XNA assemblies, an exception will be thrown. This helper is particularly useful if you want your plugin to be compliant with plugin Security Level 4, which prohibits plugin code from directly using Reflection.
+
+Example usage:
+```C#
+Terraria.Player player = /* snip */;
+int numberOfTorchAttacks = HHelpers.GetFieldValueWithReflection("numberOfTorchAttacks", player);
+```
+**This method has overloads:**
+* `object`[`GetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/343798ac-0e7e-1e71-9a63-f07adff89862.htm)`(Type type, string fieldName, object sourceObject)`
+  * Finds the specified `fieldName` on the specified `type`, instead of on `typeof(sourceObject`)
+* `object`[`GetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/d89571f0-740f-c7c2-5dec-877a879e85ee.htm)`(FieldInfo field, object sourceObject)`
+  * Uses the provided `FieldInfo field` to access `sourceObject`
+
+### _Method_ `void`[`SetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/6d2c93d8-ae4f-f172-dc27-3796681825e1.htm)`(string fieldName, object sourceObject, object newFieldValue)`
+Sets the value of the field specified by `fieldName` to the value specified by `newFieldValue` for the provided `sourceObject` using Reflection. If the type of `sourceObject` is not defined in the Terraria, ReLogic, or XNA assemblies, an exception will be thrown. This helper is particularly useful if you want your plugin to be compliant with plugin Security Level 4, which prohibits plugin code from directly using Reflection.
+
+Example usage:
+```C#
+Terraria.Player player = /* snip */;
+HHelpers.SetFieldValueWithReflection("numberOfTorchAttacks", player, 100);
+```
+**This method has overloads:**
+* `void`[`SetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/28d15c6b-9ab5-2b83-2c75-23707f5f2d62.htm)`(Type type, string fieldName, object sourceObject, object newFieldValue)`
+  * Finds the specified `fieldName` on the specified `type`, instead of on `typeof(sourceObject`)
+* `void`[`SetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/ce66dc6f-1545-8a9f-ffd6-da52a3daea6e.htm)`(FieldInfo field, object sourceObject, object newFieldValue)`
+  * Uses the provided `FieldInfo field` to operate on `sourceObject`
