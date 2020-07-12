@@ -1,4 +1,4 @@
-This section provides an overview of plugin interface that your plugins will use.
+This section provides an overview of [`HPlugin`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/a74f18f1-b695-4475-4653-d24ee3985361.htm) interface (actually a class) that your plugins will use.
 
 ***
 
