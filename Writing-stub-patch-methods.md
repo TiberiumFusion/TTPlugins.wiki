@@ -23,7 +23,7 @@ This long article covers both. Make sure you scroll all the way to the bottom to
 ***
 
 ### What is a stub patch method?
-Stub patch methods are methods of custom code which will be either prepended (prefixed) or appended (postfixed) onto existing methods inside Terraria. To get some custom code to execute inside Terraria, you write a stub patch method in your plugin and use `CreateHPatchOperation()` to tell the plugin framework where you want to apply your patch method.
+Stub patch methods are methods of custom code which will be either prepended (prefixed) or appended (postfixed) onto existing methods inside Terraria. To get some custom code to execute inside Terraria, you write a stub patch method in your plugin and use `CreateHPatchOperation()` to tell the plugin framework where you want to apply your patch method. You can create as many stub patch methods as your plugins needs.
 
 **IMPORTANT:** All stub patch methods must be `static`!
 
@@ -190,15 +190,15 @@ Example:
 ```C#
 public override void PrePatch()
 {
-	CreateHPatchOperation("Terraria.Player", "UpdateEquips", "MyPrefixPatch", HPatchLocation.Prefix);
+	CreateHPatchOperation("Terraria.Player", "UpdateEquips", "MyPrefixPatch", HPatchLocation.Prefix); // Define patch operation
 }
-public static void MyPrefixPatch(Terraria.Player __instance)
+public static void MyPrefixPatch(Terraria.Player __instance) // Stub patch method
 {
 	__instance.jumpBoost = true;
 }
 ```
 
-Your plugin can define as many patch operations as you need.
+Your plugin can define as many patch operations as your plugin needs.
 
 **IMPORTANT:** Don't forget that all your stub patch methods must be `static`!
 
