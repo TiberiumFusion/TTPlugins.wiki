@@ -1,4 +1,4 @@
-This section explains how to enable Persistent Savedata for your plugin and demonstrates how to 
+This section explains how to enable Persistent Savedata for your plugin and provides a crash course in Linq XML. For a complete demo of a plugin that uses persistent savedata in a meaningful way, please refer to the [PersistentSavedataDemo]() example plugin.
 
 ***
 
@@ -45,7 +45,12 @@ With Terraria Tweaker 2, you can inspect and modify the persistent savedata stor
 ## Crash course for using `XElement`
 Every XML node in an XML tree is an `XElement` that you can manipulate.
 
-`XElement` has many members, but these the 6 members that you will (probably) commonly use:
+`XElement` has many members, but these the 7 members that you will (probably) commonly use:
+* `new XElement(string name, object value)`
+  * Creates a new XElement with the provided name and value.
+  * For example, `new XElement("SomeData", 123)` will serialize into `<SomeData>123</SomeData>`
+  * The `name` parameter is actually an [`XName`](https://docs.microsoft.com/en-us/dotnet/api/system.xml.linq.xname?view=netframework-4.5.2), but 
+you can supply a string that will be converted to an `XName`.
 * `XElement.Value`
   * Gets or sets the string value that is inside this `XElement`
   * **Use this for "dead-end" `XElement`s that have plain data inside them.**
