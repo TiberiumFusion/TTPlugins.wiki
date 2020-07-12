@@ -5,4 +5,4 @@
 <br/>[Using persistent savedata](https://github.com/TiberiumFusion/TTPlugins/wiki/Using-persistent-savedata)
 <br/>[Helper methods](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods)
 <br/>  [Top-level helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods---Top-level-helpers)
-<br/>  [`AssetHandling` helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods---AssetHandling-helpers)
+<br/>  [AssetHandling helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods---AssetHandling-helpers)
