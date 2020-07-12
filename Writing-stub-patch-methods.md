@@ -37,7 +37,7 @@ public void Update(int i)
 	// other code
 }
 ```
-`Terraria.Player.Update` is the target method, or the method that we will either _prefix_ or _postfix_ with a stub method.
+We want to patch this method, so we call this the _target method_ or _original method_.
 
 Let's say this is the stub patch method that we wrote in our plugin:
 ```C#
@@ -200,7 +200,7 @@ public static void MyPrefixPatch(Terraria.Player __instance) // Stub patch metho
 
 Your plugin can define as many patch operations as your plugin needs.
 
-**IMPORTANT:** Don't forget that all your stub patch methods must be `static`!
+**IMPORTANT:** Don't forget that all of your stub patch methods must be `static`!
 
 ***
 
