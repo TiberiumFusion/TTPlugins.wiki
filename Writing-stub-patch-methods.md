@@ -165,6 +165,15 @@ public static void CanAcceptItemIntoInventory_MyPostfixPatch(ref bool __result)
 
 ***
 
+## How do I know what target method to patch?
+Depending on the kind of functionality you want your plugin to achieve, you will need to patch different parts of Terraria's code. Knowing where to patch is a matter of digging through the Terraria assembly structure, inspecting the execution flow, and testing patches in different locations to find a place that works well for your plugin.
+
+To inspect the Terraria code, you can use a disassembly tool like [ILSpy](https://github.com/icsharpcode/ILSpy/) or a simpler reflector like the Visual Studio object browser.
+
+Getting familiar with the structure of Terraria can be a slow process and cannot be avoided. However, to help speed up the process, you can refer to the [Useful patch targets]() article, which provides a list of methods that are good spots for a variety of patches.
+
+***
+
 ## Defining patch operations
 Creating a stub patch method is only half of the recipe. You must also use one of the [`CreateHPatchOperation()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4b535c4a-b401-ebdb-f226-059cf7226a20.htm) overloads to tell the plugin framework how you want to apply your stub patch method. If you want to look at all the overloads, you can [view them here](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4b535c4a-b401-ebdb-f226-059cf7226a20.htm). Otherwise, you can simply use the most convenient overload that will work in 99% of all situations:
 
