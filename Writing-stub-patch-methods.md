@@ -2,6 +2,15 @@ This section explains how to create stub patch methods & define patch operations
 
 ***
 
+### Patch method checklist
+Actually changing Terraria's code requires two things:
+1. A static stub patch method somewhere in your plugin's class
+2. Calling [`CreateHPatchOperation()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4b535c4a-b401-ebdb-f226-059cf7226a20.htm) on your plugin to tell the plugin framework what you want to patch and how you want to patch it.
+
+This long article covers both. Make sure you scroll all the way to the bottom to read about using `CreateHPatchOperation()` correctly!
+
+***
+
 ### Harmony
 TTPlugins uses [Harmony 2.0](https://github.com/pardeike/Harmony/) for dynamic patching. As such, when you write a patch method for you plugin, you are actually writing a Harmony stub method. Understanding how to write stub methods for Harmony is best explained by the [Harmony 2.0 wiki](https://harmony.pardeike.net/articles/patching.html). Specifically, these pages:
 * [Patching](https://harmony.pardeike.net/articles/patching.html)
@@ -13,16 +22,6 @@ The Harmony wiki is quite concise and straightforward, and won't take much time 
 
 TTPlugins only uses a subset of Harmony's features which includes prefix patches, postfix patches, and all variable injection options. Transpilers, finalizers, and prepare methods are currently not available in TTPlugins.
 
-***
-
-### Patch method checklist
-Actually changing Terraria's code requires two things:
-1. A static stub patch method somewhere in your plugin's class
-2. Calling [`CreateHPatchOperation()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4b535c4a-b401-ebdb-f226-059cf7226a20.htm) on your plugin to tell the plugin framework what you want to patch and how you want to patch it.
-
-This long article covers both. Make sure you scroll all the way to the bottom to read about using `CreateHPatchOperation()` correctly!
-
-***
 
 ### What is a stub patch method?
 Stub patch methods are methods of custom code which will be either prepended (prefixed) or appended (postfixed) onto existing methods inside Terraria.
