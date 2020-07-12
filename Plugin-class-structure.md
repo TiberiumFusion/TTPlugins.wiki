@@ -81,7 +81,7 @@ public override void ConfigurationLoaded(bool successfulConfigLoadFromDisk)
 **NOTE:** For precompiled plugins with embedded assembly resources, `ConfigurationLoaded()` is good place to load embedded resources using the [`GetPluginAssemblyResourceBytes()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/62250630-4657-5497-1ffb-c0c609ac4a3e.htm) method.
 
 ### _Method_ [`PrePatch()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/aa2f948e-71a2-5567-7b2e-6c3bb6894432.htmm)
-This is a virtual method which is called immediately before the plugin framework performs any patch operations that your plugin has defined. For more information on patch operations, please refer to the article [Writing stub patch methods](). **Your plugin should override `PrePatch()` to define its patch operations using the various [`CreateHPatchOperation()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4b535c4a-b401-ebdb-f226-059cf7226a20.htm) overloads.**
+This is a virtual method which is called immediately before the plugin framework performs any patch operations that your plugin has defined. For more information on patch operations, please refer to the article [Writing stub patch methods](https://github.com/TiberiumFusion/TTPlugins/wiki/Writing-stub-patch-methods). **Your plugin should override `PrePatch()` to define its patch operations using the various [`CreateHPatchOperation()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4b535c4a-b401-ebdb-f226-059cf7226a20.htm) overloads.**
 
 Example:
 ```C#
