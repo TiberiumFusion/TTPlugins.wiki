@@ -14,7 +14,7 @@ This wiki is intended for plugin authors and explains how to write your own plug
 * Helper methods
 * Security level compliance
 * Diagnosing errors & debugging
-* Common patch targets
+* Useful patch targets
 
 ### ◆ Advanced Topics
 * Precompiling your plugin (+ pitfalls)
