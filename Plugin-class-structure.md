@@ -101,7 +101,7 @@ The plugin framework uses the following process:
 3. The framework reads `HasPersistentSavedata` from your plugin and loads plugin configuration & savedata accordingly.
 4. Your plugin's `ConfigurationLoaded()` is called. If your plugin throws an exception, it will immediately be skipped.
 5. Your plugin's `PrePatch()` is called. If your plugin throws an exception, it will immediately be skipped.
-6. The plugin framework will perform all patch operations defined by your plugin. If your plugin has an invalid patch operation (e.g. patching a null method, patching a restricted type, etc.), that operation will be skipped, an report will be logged, and the framework will simply move onto the next patch operation.
+6. The plugin framework will perform all patch operations defined by your plugin. If your plugin has an invalid patch operation (e.g. patching a null method, patching a restricted type, etc.), that operation will be skipped, a report will be logged, and the framework will simply move onto the next patch operation.
 
 ***
 
