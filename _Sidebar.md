@@ -7,3 +7,4 @@
 <br/>  [Top-level helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-Top-level-helpers)
 <br/>  [AssetHandling helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-AssetHandling-helpers)
 <br/>  [StringDrawing helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-StringDrawing-Helpers)
+<br/>  [InputReading helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-InputReading-helpers)
