@@ -34,7 +34,7 @@ You can ignore `Identity`, but it is recommended that you assign the 4 propertie
 ### _Property_ [`Configuration`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4e331233-c9d5-a4c4-f4e2-37576e07cd31.htm)
 This object contains configuration information that is specific to your plugin. Currently, there is only one property in `Configuration` that your plugin can work with:
 * _Property_ [`Savedata`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/419b8cae-e3d2-3b6f-468c-329f5f725a73.htm)
-  * An [`XElement`](https://docs.microsoft.com/en-us/dotnet/api/system.xml.linq.xelement?view=netframework-4.5.2) that contains your plugin's persistent savedata. For more information on persistent savedata, please refer to the article [Persistent savedata]().
+  * An [`XElement`](https://docs.microsoft.com/en-us/dotnet/api/system.xml.linq.xelement?view=netframework-4.5.2) that contains your plugin's persistent savedata. For more information on persistent savedata, please refer to the article [Using persistent savedata](https://github.com/TiberiumFusion/TTPlugins/wiki/Using-persistent-savedata).
 
 **NOTE:** `Configuration` will be null or empty before `ConfigurationLoaded()` is called on your plugin.
 
