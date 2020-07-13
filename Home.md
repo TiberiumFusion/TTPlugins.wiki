@@ -4,7 +4,7 @@ TTPlugins is the usercode plugin framework for [Terraria Tweaker 2](https://foru
 
 This wiki is intended for plugin authors and explains how to write your own plugins. Example plugins, video tutorials, and reference material are all provided here.
 
-Please note: Pages are still being added to this wiki and not all information is complete.
+**Please note: Pages are still being added to this wiki and not all information is complete.**
 
 ***
 
