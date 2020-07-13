@@ -1,7 +1,7 @@
 This section outlines the static helpers in [`HHelpers`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/1dffc343-7d20-41a3-421a-6f02aa2332c6.htm) that are available to all plugins. Using helpers can simplify your code and improve compliance with [plugin security levels](https://github.com/TiberiumFusion/TTPlugins/wiki/Security-level-compliance).
 
-**This section only provides a brief overview of each helper and demonstrates how to practically use them.**
-<br/>For complete technical information on a helper, click on its name to visit the TTPlugins technical reference site.
+**These sections only provide a brief overview of each helper and demonstrates how to practically use them.**
+<br/>For complete technical information on any helper, click on its name to visit the TTPlugins technical reference site.
 
 ***
 
