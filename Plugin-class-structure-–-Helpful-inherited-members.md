@@ -1,0 +1,42 @@
+**←** Back to the [Plugin class structure](https://github.com/TiberiumFusion/TTPlugins/wiki/Plugin-class-structure) article.
+
+***
+
+The [`HPlugin`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/a74f18f1-b695-4475-4653-d24ee3985361.htm) base type provides several helpful members for you to use.
+
+**These are all _instance_ members and thus are not available in your plugin's `static` stub patch methods.**
+
+***
+
+### _Method_ `void`[`CreateHPatchOperation`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/46f150ed-794d-215d-16de-51c08e9e3db4.htm)`(string targetTypeFullName, string targetMethodName, string stubMethodName, HPatchLocation patchLocation, int patchPriority = -1)`
+This is the most convenient overload of the method you must use to define [`HPatchOperation`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/0fed65ce-584d-2c3a-bcaf-c976f0053f67.htm)s in your plugin. To learn about writing patch methods and defining patch operations, please refer to the [Writing stub patch methods](https://github.com/TiberiumFusion/TTPlugins/wiki/Writing-stub-patch-methods) article.
+
+Parameters:
+* `targetTypeFullName` - The full name of the `Type` that contains the target method. For example, `"Terraria.Player"`.
+* `targetMethodName` - The name of the target method that will be patched. For example, `"UpdateEquips"`.
+* `stubMethodName` - The name of the stub patch method _in the plugin class_ that will be patched onto the target method.
+* `patchLocation` - A value from [`HPatchLocation`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/5704b021-3e69-b474-b249-9d8a70861292.htm), either `HPatchLocation.Prefix` or `HPatchLocation.Postifx`. Determines whether your stub patch method will be applied as a prefix or postfix patch.
+
+Example usage:
+```C#
+CreateHPatchOperation("Terraria.Player", "UpdateEquips", "MyPrefixPatch", HPatchLocation.Prefix); // MyPrefixPatch is a static method in the calling class
+```
+
+**This method has several overloads.** You can [view them all here](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4b535c4a-b401-ebdb-f226-059cf7226a20.htm).
+
+### _Property_ [`Assembly`](https://docs.microsoft.com/dotnet/api/system.reflection.assembly)[`PluginAssembly`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/53619ed5-e735-6408-95df-ca8642dae5a7.htm)
+Gets the `Assembly` that contains your plugin class.
+
+### _Method_ `byte[]`[`GetPluginAssemblyResourceBytes`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/62250630-4657-5497-1ffb-c0c609ac4a3e.htm)`(string resourceName)`
+Gets the `byte[]` that constitutes an embedded assembly resource from your plugin's `PluginAssembly` property. This method is particularly useful under Security Level 3, which prohibits direct use of `Stream`s.
+
+Internally, this method uses [`GetManifestResourceStream()`](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.assembly.getmanifestresourcestream?view=netframework-4.5.2#System_Reflection_Assembly_GetManifestResourceStream_System_String_).
+
+Example usage:
+```C#
+GetPluginAssemblyResourceBytes("CoolTerrariaDude.Plugins.MyCoolWeapon.WeaponSprite.png");
+```
+
+***
+
+**←** Back to the [Plugin class structure](https://github.com/TiberiumFusion/TTPlugins/wiki/Plugin-class-structure) article.
