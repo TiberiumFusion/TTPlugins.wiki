@@ -9,7 +9,7 @@ Plugins have both static and instance components. The static side of your plugin
 
 ***
 
-### Base Type
+## Base Type
 All plugins must extend from [`HPlugin`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/a74f18f1-b695-4475-4653-d24ee3985361.htm) in order to be recognized by the plugin framework. `HPlugin` provides 3 properties and 3 virtual methods for your plugin to utilize:
 * _Property_ [`Identity`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/351cc869-44dd-f3b0-aee7-e85d31fdc684.htm)
 * _Property_ [`Configuration`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/1ecadd57-71b3-f340-a538-dca763854877.htm)
@@ -94,7 +94,13 @@ public override void PrePatch()
 
 ***
 
-### Execution order
+## Helpful inherited members
+The [`HPlugin`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/a74f18f1-b695-4475-4653-d24ee3985361.htm) base type provides several helpful instance members that your plugin can use.
+<br/>**Please refer to the [Helpful inherited members](https://github.com/TiberiumFusion/TTPlugins/wiki/Plugin-class-structure-–-Helpful-inherited-members) article for more information.**
+
+***
+
+## Execution order
 The plugin framework uses the following process:
 1. An instance of your plugin is created.
 2. Your plugin's `Initialize()` is called. If your plugin throws an exception, it will immediately be skipped.
