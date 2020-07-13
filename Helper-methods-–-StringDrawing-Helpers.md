@@ -2,7 +2,7 @@
 
 ***
 
-These helpers are located in the nested [`HHelpers.StringDrawing`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/26cc62a3-2ee0-d4e3-31a3-3209ef7e26c9.htm) class and assist in drawing text with ReLogic's subclassed `DynamicSpriteFont`s.
+These helpers are located in the nested [`HHelpers.StringDrawing`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/26cc62a3-2ee0-d4e3-31a3-3209ef7e26c9.htm) class and assist in drawing text with ReLogic's subclassed `DynamicSpriteFont` type.
 
 **All helper methods are `static`.**
 
