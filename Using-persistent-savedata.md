@@ -170,4 +170,4 @@ The [PersistentSavedataDemo]() example plugin is a complete demo of how to use p
 ***
 
 ## Next
-Read the [Helper methods]() article to learn about the various helper methods that your plugin can use.
+Read the [Helper methods](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods) article to learn about the various helper methods that your plugin can use.
