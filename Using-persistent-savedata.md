@@ -2,7 +2,7 @@ This section explains how to enable Persistent Savedata for your plugin and prov
 
 ***
 
-### What is persistent savedata?
+## What is persistent savedata?
 When a user enables a plugin in one of their Tweak Lists, an XML element is created inside that Tweak List to store data for the plugin. During Terraria gameplay, the plugin can modify an in-memory copy of that XML element to read and write new savedata. When the user exits Terraria normally (i.e. the Exit button on the main menu), the in-memory copy of the XML is written back into the Tweak List. In this way, a plugin can store and retrieve persistent data between Terraria launches without needing to manage a custom savedata solution.
 
 Persistent savedata is useful for:
@@ -36,7 +36,7 @@ Using Terraria Tweaker 2's plugin manager, the end user can modify the persisten
 
 You don't have to validate the top-level `<Savedata>` element. If `<Savedata>` element is missing, the plugin framework will generate a new one before providing it to your plugin.
 
-**Viewing & editing persistent savedata**
+### Viewing & editing persistent savedata
 
 With Terraria Tweaker 2, you can inspect and modify the persistent savedata stored for each plugin inside your Tweak Lists. For more information on this, please refer to the [Diagnosing errors & debugging]() article.
 
