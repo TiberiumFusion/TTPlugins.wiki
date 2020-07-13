@@ -16,6 +16,7 @@ These articles cover the process for creating typical plugins in rather complete
 * [Helper methods](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods)
   * [Top-level helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-Top-level-helpers)
   * [`AssetHandling` helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-AssetHandling-helpers)
+  * [`StringDrawing` helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-StringDrawing-Helpers)
 * Security level compliance
 * Diagnosing errors & debugging
 * Useful patch targets
