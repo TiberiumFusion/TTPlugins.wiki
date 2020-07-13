@@ -10,7 +10,7 @@ The `HHelpers` class is split into several sections (using nested classes) to im
 * [Top-level helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-Top-level-helpers) - These are mostly methods which use Reflection to find, access, and manipulate types & members.
 * [`AssetHandling` helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-AssetHandling-helpers) - These deal with XNA assets, such as `Texture2D`.
 * [`StringDrawing` helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-StringDrawing-Helpers) - These assist in drawing text with ReLogic's subclassed `DynamicSpriteFont`s.
-* [`InputReading` helpers]() - These get information about the local player's input, such what `Keys` are currently held.
+* [`InputReading` helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-InputReading-helpers) - These get information about the local player's input, such what `Keys` are currently held.
 * [`UIState` helpers]() - These provide information about how the local player is currently interacting with the ingame gui.
 
 **Click on a section to view its individual reference page.**
