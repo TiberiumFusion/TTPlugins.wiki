@@ -26,7 +26,7 @@ These articles cover the process for creating typical plugins in rather complete
 * Useful patch targets
 
 ### ◆ Advanced Topics
-* Precompiling your plugin (+ pitfalls)
+* Developing with an IDE (precompiling your plugin)
 * Embedding assets in your plugin
 
 ### ◆ Example Plugins
