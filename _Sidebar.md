@@ -13,3 +13,9 @@
 <br/>    [InputReading helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-InputReading-helpers)
 <br/>    [UIState helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-UIState-helpers)
 <br/>  [Security level compliance](https://github.com/TiberiumFusion/TTPlugins/wiki/Security-level-compliance)
+
+◆ **Advanced Topics**
+<br/>  [Precompiling your plugin](https://github.com/TiberiumFusion/TTPlugins/wiki/Precompiling-your-plugin)
+<br/>  [Developing with Visual Studio](https://github.com/TiberiumFusion/TTPlugins/wiki/Developing-with-Visual-Studio)
+<br/>    [Creating a project for your plugin](https://github.com/TiberiumFusion/TTPlugins/wiki/Creating-a-VS-project-for-your-plugin)
+<br/>    [Embedding resources in your plugin](https://github.com/TiberiumFusion/TTPlugins/wiki/Embedding-resources-in-your-plugin)
