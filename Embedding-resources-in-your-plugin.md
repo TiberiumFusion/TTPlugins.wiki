@@ -11,7 +11,7 @@ For a complete example that uses embedded resources in a meaningful way, please 
 ## Why embed resources?
 If you want to make a plugin that adds new items, weapons, NPCs, etc to Terraria, you will need sprites and maybe sound effects. These images and audio files can be stored inside your precompiled plugin assembly as _embedded resources_, which your plugin code can then extract and use.
 
-You must precompile your plugin assembly in order to embed resources. If you are not already set up to precompile your plugin assembly, please refer to the article [Precompiling your plugin](https://github.com/TiberiumFusion/TTPlugins/wiki/Precompiling-your-plugin) for more information.
+**You must precompile your plugin assembly in order to embed resources.** If you are not already set up to precompile your plugin assembly, please refer to the article [Precompiling your plugin](https://github.com/TiberiumFusion/TTPlugins/wiki/Precompiling-your-plugin) for more information.
 
 ## How to embedding resources with Visual Studio
 This is very simple. Add a file to your project, then set its build action to Embedded Resource.
