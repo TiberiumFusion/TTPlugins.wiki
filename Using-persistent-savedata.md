@@ -1,4 +1,6 @@
-This section explains how to enable Persistent Savedata for your plugin and provides a crash course in Linq XML. For a complete demo of a plugin that uses persistent savedata in a meaningful way, please refer to the [PersistentSavedataDemo]() example plugin.
+This section explains how to enable Persistent Savedata for your plugin and provides a crash course in Linq XML.
+
+For a complete demo of a plugin that uses persistent savedata in a meaningful way, please refer to the [PersistentSavedataDemo]() example plugin.
 
 ***
 
