@@ -9,8 +9,8 @@ For more details on the benefits and drawbacks of precompiling your plugin, plea
 
 ## Subsections
 * [Creating a project for your plugin](https://github.com/TiberiumFusion/TTPlugins/wiki/Creating-a-VS-project-for-your-plugin) - This article is intended for beginners to Visual Studio and demonstrates how to correctly set up a project to compile your plugin.
-* Line-by-line debugging - Explains how to debug your plugin code line-by-line. Some experience with Visual Studio is required.
-* Embedding assets in your plugin - Shows how to embed resources into your plugin assembly and retrieve them in your plugin code.
+* Embedding assets in your plugin - This article shows how to embed resources into your plugin assembly and retrieve them in your plugin code.
+* Line-by-line debugging - This article explains how to debug your plugin code line-by-line. Some experience with Visual Studio is required.
 
 **Click on a section to view its individual reference page.**
 
