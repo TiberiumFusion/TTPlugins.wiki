@@ -30,7 +30,7 @@ These articles cover the process for creating typical plugins in rather complete
 * [Developing with Visual Studio](https://github.com/TiberiumFusion/TTPlugins/wiki/Developing-with-Visual-Studio)
   * [Creating a project for your plugin](https://github.com/TiberiumFusion/TTPlugins/wiki/Creating-a-VS-project-for-your-plugin)
   * [Embedding resources in your plugin](https://github.com/TiberiumFusion/TTPlugins/wiki/Embedding-resources-in-your-plugin)
-  * Line-by-line debugging
+  * [Debugging with your plugin's source code](https://github.com/TiberiumFusion/TTPlugins/wiki/Source-code-debugging)
 
 ### ◆ Example Plugins
 * [SinglePatchDemo](https://github.com/TiberiumFusion/TTPlugins/blob/master/ExamplePlugins/Simple/SinglePatchDemo.cs)
