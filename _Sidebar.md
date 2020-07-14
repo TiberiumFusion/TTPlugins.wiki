@@ -19,3 +19,4 @@
 <br/>  [Developing with Visual Studio](https://github.com/TiberiumFusion/TTPlugins/wiki/Developing-with-Visual-Studio)
 <br/>    [Creating a project](https://github.com/TiberiumFusion/TTPlugins/wiki/Creating-a-VS-project-for-your-plugin)
 <br/>    [Embedding resources](https://github.com/TiberiumFusion/TTPlugins/wiki/Embedding-resources-in-your-plugin)
+<br/>    [Source code debugging](https://github.com/TiberiumFusion/TTPlugins/wiki/Source-code-debugging)
