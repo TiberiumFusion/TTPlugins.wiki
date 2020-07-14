@@ -24,6 +24,9 @@ If you do not have Visual Studio, you can download the Community edition from [t
 
 ![Step 2c img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step2c.png)
 
+**◆ IMPORTANT:**
+<br/>Depending on what types your plugin needs to be aware of, you will probably also need to add references to Terraria.exe itself and maybe some XNA assemblies. You can find Terraria.exe in your Terraria install folder, naturally. You can dig out the XNA assemblies from your computer's [GAC](https://docs.microsoft.com/en-us/dotnet/framework/app-domains/gac) or you can install the [XNA 4.0 Refresh SDK](https://www.microsoft.com/en-us/download/details.aspx?id=27599) and find the reference assemblies at `C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86`.
+
 ◆ Open the project properties and enter an assembly name and namespace for your project. If you are importing a plugin that you created in Terraria Tweaker 2, use the same name and namespace that's inside your plugin source code file(s).
 
 ![Step 3 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step3.png)
