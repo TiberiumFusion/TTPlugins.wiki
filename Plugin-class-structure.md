@@ -19,7 +19,7 @@ All plugins must extend from [`HPlugin`](https://www.tiberiumfusion.com/product/
 * _Method_ [`PrePatch()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/aa2f948e-71a2-5567-7b2e-6c3bb6894432.htm)
 
 ### _Property_ [`Identity`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/c6ac9ac9-6dda-adb0-f62c-a864d09fa0bd.htm)
-This is a purely information object which describes your plugin. `Identity` is used to identify your plugin to the user while their game is running and has 4 properties that you can set:
+This is a purely informational object which describes your plugin. `Identity` is used to identify your plugin to the user while their game is running and has 4 properties that you can set:
 * _Property_ [`PluginName`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/48ba2741-930d-80da-64bc-5f4b7a1c9007.htm)
   * The human-friendly name of your plugin. For example: _Cool Terraria Dude's Crazy Spawns Plugin_
 * _Property_ [`PluginDescription`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/7d957f9e-5788-f6bb-a9c3-be2d82513756.htm)
