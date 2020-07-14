@@ -116,4 +116,4 @@ The [CompleteWeaponDemo](https://github.com/TiberiumFusion/TTPlugins/tree/master
 ***
 
 ## Next
-Read the [Line-by-line debugging]() article to learn how to debug your plugin's code with Visual Studio's debugger.
+Read the [Source code debugging](https://github.com/TiberiumFusion/TTPlugins/wiki/Source-code-debugging) article to learn how to debug your plugin's code with Visual Studio's debugger.
