@@ -1,0 +1,62 @@
+**←** Back to the [Developing with Visual Studio (precompiling your plugin)]() overview article.
+
+***
+
+This section explains how to create a Visual Studio solution & project to compile your plugin and is intended for beginners. These steps are very basic and will work with any IDE, however.
+
+***
+
+
+## Creating a plugin project
+This is a brief overview of how to create a project to compile a plugin. These steps are shown with Visual Studio 2017, but you can use any IDE you like, as long as it can compile .NET projects.
+
+If you do not have Visual Studio, you can download the Community edition from [the Visual Studio website](https://visualstudio.microsoft.com/). There are also various getting started materials on the Visual Studio website that are helpful for beginners.
+
+◆ Start the New Project wizard and pick the Class Library (.NET Framework) template. Enter a name & location for your plugin project. It is recommended to target to .NET 4.5.2, which is the version that TTPlugins is compiled against; however, any 4.x version will work fine. Click OK to create the solution and project.
+
+![Step 1 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step1.png)
+
+◆ In the Solution Explorer, right click on the project References and add a reference to TTPlugins.dll. You can reference the version that's included in the Terraria Tweaker 2 install files, or you can download TTPlugins.dll and its XML code documentation file from the [Releases](https://github.com/TiberiumFusion/TTPlugins/releases) page (recommended).
+
+![Step 2 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step2.png)
+
+![Step 2b img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step2b.png)
+
+![Step 2c img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step2c.png)
+
+◆ Open the project properties and enter an assembly name and namespace for your project. If you are importing a plugin that you created in Terraria Tweaker 2, use the same name and namespace that's inside your plugin source code file(s).
+
+![Step 3 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step3.png)
+
+![Step 4 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step4.png)
+
+◆ [Download the plugin class template from this repository](https://github.com/TiberiumFusion/TTPlugins/blob/master/Resources/PluginTemplate.cs). Open the default Class1.cs file and replace its contents with the contents of the PluginTemplate.cs. If you are importing a plugin that you already created in Terraria Tweaker 2, simply copy and paste the contents of your old plugin file instead of the contents of the template.
+
+![Step 5 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step5.png)
+
+![Step 6 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step6b.png)
+
+◆ If you are using the template, fill out all of the `{{TEMPLATE}}` sections. Each section corresponds to a field in Terraria Tweaker 2's new plugin wizard. The `{{TEMPLATE_NAMESPACE}}` section should match the namespace you entered in the project Properties.
+
+![Step 7 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step7.png)
+
+◆ Rename the Class1.cs file to match the name of your plugin class.
+
+![Step 8 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step8.png)
+
+◆ You can now build the solution or project and Visual Studio will compile your plugin.
+
+![Step 9 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step9.png)
+
+◆ In the project's output folder, you will find your compiled plugin assembly, as well as TTPlugins and a bunch of XNA dependencies. You can ignore the XNA dependencies.
+
+![Step 10 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step10.png)
+
+◆ You can now copy your new plugin DLL file (and PDB if you are debugging) to your Plugins folder, then open Terraria Tweaker 2, edit a Tweak List, and enable your plugin.
+
+![Step 11 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step11.png)
+
+***
+
+## Next
+Read the [Diagnosing errors & debugging]() article to learn strategies for identifying and fixing errors in your plugin.
