@@ -1,4 +1,4 @@
-**←** Back to the [Developing with Visual Studio (precompiling your plugin)]() overview article.
+**←** Back to the [Developing with Visual Studio]() overview article.
 
 ***
 
@@ -58,5 +58,4 @@ If you do not have Visual Studio, you can download the Community edition from [t
 
 ***
 
-## Next
-Read the [Diagnosing errors & debugging]() article to learn strategies for identifying and fixing errors in your plugin.
+**←** Back to the [Developing with Visual Studio]() overview article.
