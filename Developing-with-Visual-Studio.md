@@ -12,6 +12,4 @@ For more details on the benefits and drawbacks of precompiling your plugin, plea
 * Embedding assets in your plugin - This article shows how to embed resources into your plugin assembly and retrieve them in your plugin code.
 * Line-by-line debugging - This article explains how to debug your plugin code line-by-line. Some experience with Visual Studio is required.
 
-**Click on a section to view its individual reference page.**
-
 ***
