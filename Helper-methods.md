@@ -13,8 +13,6 @@ The `HHelpers` class is split into several sections (using nested classes) to im
 * [`InputReading` helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-InputReading-helpers) - These get information about the local player's input, such what `Keys` are currently held.
 * [`UIState` helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-–-UIState-helpers) - These provide information about how the local player is currently interacting with the ingame gui.
 
-**Click on a subsection to view its individual reference page.**
-
 ***
 
 ## Next
