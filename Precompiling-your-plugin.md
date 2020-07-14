@@ -15,7 +15,13 @@ There are some pros and cons which you must consider before precompiling a plugi
 ### Major Drawbacks
 * If the signature of a method changes that's defined in Terraria, TTPlugins, or any reference your plugin has, and your plugin directly uses that method, you will need to recompile your plugin with updated references. For example, if a Terraria update adds new parameters to a method that your directly plugin uses, you must reference the updated Terraria assembly, potentially revise your code, and recompile your plugin. This is an unlikely possibility, but can certainly happen.
 
-***
+## Should I precompile my plugin?
+This depends on your project and is up to you. However, consider the following:
+* Small plugins with few lines of code will be easier to manage & revise when kept in source code form.
+* Large plugins may require many different classes and dense logic, which will be easier to manage using an IDE.
+* Plugins that need embedded resources to add new assets to Terraria _must_ be precompiled.
+
+The scale of your project will most likely be the deciding factor.
 
 ## How do I precompile my plugin?
 If you want to precompile your plugin, you will need to setup yourself up with an IDE that can build .NET Framework projects. Create a project, reference TTPlugins.dll, and add your plugin source code files, then build your project. That's all there is to it.
