@@ -62,4 +62,4 @@ If you do not have Visual Studio, you can download the Community edition from [t
 ***
 
 ## Next
-Read the [Embedding assets in your plugin]() article to learn how to add images, sound, and other assets to your plugin as embedded resources.
+Read the [Embedding assets in your plugin](https://github.com/TiberiumFusion/TTPlugins/wiki/Embedding-resources-in-your-plugin) article to learn how to add images, sound, and other assets to your plugin as embedded resources.
