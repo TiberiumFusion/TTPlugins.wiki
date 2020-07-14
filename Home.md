@@ -26,8 +26,11 @@ These articles cover the process for creating typical plugins in rather complete
 * Useful patch targets
 
 ### ◆ Advanced Topics
-* Developing with Visual Studio (precompiling your plugin)
-* Embedding assets in your plugin
+* [Precompiling your plugin](https://github.com/TiberiumFusion/TTPlugins/wiki/Precompiling-your-plugin)
+* [Developing with Visual Studio](https://github.com/TiberiumFusion/TTPlugins/wiki/Developing-with-Visual-Studio)
+  * [Creating a project for your plugin](https://github.com/TiberiumFusion/TTPlugins/wiki/Creating-a-VS-project-for-your-plugin)
+  * Embedding assets in your plugin
+  * Line-by-line debugging
 
 ### ◆ Example Plugins
 * [SinglePatchDemo](https://github.com/TiberiumFusion/TTPlugins/blob/master/ExamplePlugins/Simple/SinglePatchDemo.cs)
