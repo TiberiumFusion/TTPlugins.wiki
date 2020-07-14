@@ -1,18 +1,18 @@
-**←** Back to the [Developing with Visual Studio]() overview article.
+**←** Back to the [Developing with Visual Studio](https://github.com/TiberiumFusion/TTPlugins/wiki/Developing-with-Visual-Studio) overview article.
 
 ***
 
-This section explains how to create a Visual Studio solution & project to compile your plugin and is intended for beginners. These steps are very basic and will work with any IDE, however.
+This section explains how to create a Visual Studio solution & project to compile your plugin and is intended for beginners. These steps are very basic, however, and can be translated to almost any .NET IDE.
 
 ***
 
 
 ## Creating a plugin project
-This is a brief overview of how to create a project to compile a plugin. These steps are shown with Visual Studio 2017, but you can use any IDE you like, as long as it can compile .NET projects.
+These steps are shown with Visual Studio 2017, but you can use any IDE you like, as long as it can compile .NET projects.
 
 If you do not have Visual Studio, you can download the Community edition from [the Visual Studio website](https://visualstudio.microsoft.com/). There are also various getting started materials on the Visual Studio website that are helpful for beginners.
 
-◆ Open the New Project wizard and pick the Class Library (.NET Framework) template. Enter a name & location for your plugin project. It is recommended to target to .NET 4.5.2, which is the version that TTPlugins is compiled against; however, any 4.x version will work fine. Click OK to create the solution and project.
+◆ Open the New Project wizard (File -> New -> Project) and pick the Class Library (.NET Framework) template. Enter a name & location for your plugin project. It is recommended to target to .NET 4.5.2, which is the version that TTPlugins is compiled against; however, any 4.x version will work fine. Click OK to create the solution and project.
 
 ![Step 1 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step1.png)
 
@@ -58,4 +58,5 @@ If you do not have Visual Studio, you can download the Community edition from [t
 
 ***
 
-**←** Back to the [Developing with Visual Studio]() overview article.
+## Next
+Read the [Embedding assets in your plugin]() article to learn how to add images, sound, and other assets to your plugin as embedded resources.
