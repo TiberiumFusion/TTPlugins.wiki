@@ -20,7 +20,7 @@ if (HHelpers.InputReading.IsKeyDown(Keys.A))
 ```
 
 ### _Method_ `bool`[`IsKeyPressed`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/c87a8054-fd4b-aa38-0f5a-c99828173128.htm)`(Keys key)`
-Checks if the specified `key` was held down during the last update and is released in the current update. In other words, this will only return `true` for the single update cycle after the local player has released the key. Returns `true` or `false`.
+Checks if the specified [`Keys`](https://docs.microsoft.com/en-us/previous-versions/windows/xna/bb197781(v=xnagamestudio.40))`key` was held down during the last update and is released in the current update. In other words, this will only return `true` for the single update cycle after the local player has released the key. Returns `true` or `false`.
 
 Example usage:
 ```C#
@@ -31,7 +31,7 @@ if (HHelpers.InputReading.IsKeyPressed(Keys.A))
 ```
 
 ### _Method_ `bool`[`IsKeyComboDown`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/5e1156eb-a2ee-abb8-2fe9-cf46ac399656.htm)`(Keys baseKey, Keys modifierKey)`
-Return `true` if the `baseKey` is currently held AND that the `modifierKey` is currently held down. Returns `false` otherwise. If `modifierKey` equals `Keys.None`, that part of the check is skipped, and this method becomes functionally equivalent to `IsKeyDown()`.
+Return `true` if the [`Keys`](https://docs.microsoft.com/en-us/previous-versions/windows/xna/bb197781(v=xnagamestudio.40))`baseKey` is currently held AND that the `modifierKey` is currently held down. Returns `false` otherwise. If [`Keys`](https://docs.microsoft.com/en-us/previous-versions/windows/xna/bb197781(v=xnagamestudio.40))`modifierKey` equals `Keys.None`, that part of the check is skipped, and this method becomes functionally equivalent to `IsKeyDown()`.
 
 Example usage:
 ```C#
@@ -43,7 +43,7 @@ if (HHelpers.InputReading.IsKeyComboDown(Keys.A, Keys.LeftControl))
 ```
 
 ### _Method_ `bool`[`IsKeyComboPressed`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/b6d41f47-4618-6fbd-2639-6076be8ea18e.htm)`(Keys baseKey, Keys modifierKey)`
-Return `true` if the `baseKey` was just pressed (see `IsKeyPressed()`) AND that the `modifierKey` is currently held down. Returns `false` otherwise. If `modifierKey` equals `Keys.None`, that part of the check is skipped, and this method becomes functionally equivalent to `IsKeyPressed()`.
+Return `true` if the [`Keys`](https://docs.microsoft.com/en-us/previous-versions/windows/xna/bb197781(v=xnagamestudio.40))`baseKey` was just pressed (see `IsKeyPressed()`) AND that the [`Keys`](https://docs.microsoft.com/en-us/previous-versions/windows/xna/bb197781(v=xnagamestudio.40))`modifierKey` is currently held down. Returns `false` otherwise. If `modifierKey` equals `Keys.None`, that part of the check is skipped, and this method becomes functionally equivalent to `IsKeyPressed()`.
 
 **TIP:** This is a good method for detecting if the user has just pressed a hotkey combo, such as Ctrl + A.
 
