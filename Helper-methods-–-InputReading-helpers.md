@@ -9,7 +9,7 @@ These helpers are located in the nested [`HHelpers.InputReading`](https://www.ti
 ***
 
 ### _Method_ `bool`[`IsKeyDown`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/f35e3acd-e94d-46cd-1630-c32581b06bcc.htm)`(Keys key)`
-Checks if the specified `key` is currently held down or not. Returns `true` if it is down, or `false` if it is up.
+Checks if the specified [`Keys`](https://docs.microsoft.com/en-us/previous-versions/windows/xna/bb197781(v=xnagamestudio.40))`key` is currently held down or not. Returns `true` if it is down, or `false` if it is up.
 
 Example usage:
 ```C#
