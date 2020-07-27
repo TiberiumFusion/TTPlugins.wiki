@@ -167,7 +167,7 @@ void SafelyLoadXML()
 ***
 
 ### Full plugin example with persistent savedata
-The [PersistentSavedataDemo]() example plugin is a complete demo of how to use persistent savedata in a meaningful way.
+The [PersistentSavedataDemo](https://github.com/TiberiumFusion/TTPlugins/blob/master/ExamplePlugins/Simple/PersistentSavedataDemo.cs) example plugin is a complete demo of how to use persistent savedata in a meaningful way.
 
 ***
 
