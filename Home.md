@@ -41,7 +41,8 @@ These articles cover the process for creating typical plugins in rather complete
   * An advanced plugin that adds a new weapon (+ projectile) to Terraria, using embedded assembly resources. This plugin is precompiled with a Visual Studio project.
 
 ### ◆ Video Tutorials
-_Video tutorials are coming soon and will be added over time._
+_More video tutorials are coming soon and will be added over time._
+* [Creating a Basic Plugin (Part 1)](https://www.youtube.com/watch?v=zHvO8qw-p1Q)
 
 ***
 
