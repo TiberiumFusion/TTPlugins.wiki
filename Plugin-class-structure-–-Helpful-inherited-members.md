@@ -34,7 +34,7 @@ Internally, this method uses [`GetManifestResourceStream()`](https://docs.micros
 
 Example usage:
 ```C#
-GetPluginAssemblyResourceBytes("CoolTerrariaDude.Plugins.MyCoolWeapon.WeaponSprite.png");
+byte[] pngBytes = GetPluginAssemblyResourceBytes("CoolTerrariaDude.Plugins.MyCoolWeapon.WeaponSprite.png");
 ```
 
 **TIP:** For information on how to use embedded resources, please refer to the [Embedding resources in your plugin](https://github.com/TiberiumFusion/TTPlugins/wiki/Embedding-resources-in-your-plugin) article.
