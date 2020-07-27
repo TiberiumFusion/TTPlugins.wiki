@@ -58,7 +58,7 @@ Using Terraria Tweaker 2, you can test your plugin against all four Security Lev
 
 ![Step 2 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/securitycompliance/step2.png)
 
-_This example plugin uses a `MemoryStream`, and thus violates Security Level 3, but is otherwise compatible with Levels 1, 2, and 4._
+_This example plugin uses a `MemoryStream`, and thus violates Security Level 3, but is otherwise compatible with Levels 1 and 2. Even though this plugin does not violate any of the Level 4 specific tests, it will not run under Level 4 because Level 4 includes every level below it._
 
 ◆ If you are using Terraria Tweaker 2's included code editor, you can quickly test your plugin while you are writing code, using the **Test** button in the toolbar.
 
