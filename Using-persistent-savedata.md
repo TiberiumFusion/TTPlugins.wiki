@@ -27,7 +27,7 @@ To work with persistent savedata, you will use the the ["LINQ to XML"](https://d
 	<!--If you are manually editing this savedata, do NOT modify the top-level <Savedata> element!-->
 </Savedata>
 ```
-That `<Savedata>` tag, plus its content, equals your plugin's `Configuration.Savedata` `XElement`. You can put anything you want inside the `Savedata` element. The data inside will be maintained between Terraria launches.
+That `<Savedata>` tag (aka element), plus its content, equals your plugin's `Configuration.Savedata` `XElement`. You can put anything you want inside the `Savedata` element. The data inside will be maintained between Terraria launches.
 
 **NOTE:** Do _not_ rename the `Savedata` object to have a different tag name.
 
