@@ -35,6 +35,8 @@ These articles cover the process for creating typical plugins in rather complete
 ### ◆ Example Plugins
 * [SinglePatchDemo](https://github.com/TiberiumFusion/TTPlugins/blob/master/ExamplePlugins/Simple/SinglePatchDemo.cs)
   * A basic plugin that increases player speed.
+* [PersistentSavedataDemo](https://github.com/TiberiumFusion/TTPlugins/blob/master/ExamplePlugins/Simple/PersistentSavedataDemo.cs)
+  * An "upgrade" of the SinglePatchDemo plugin. Gives the player a speed boost that can be controlled with ingame hotkeys and uses persistent savedata to save the speed boost intensity between Terraria launches.
 * [PrecompiledPluginDemo](https://github.com/TiberiumFusion/TTPlugins/tree/master/ExamplePlugins/Simple/PrecompiledPluginDemo)
   * A basic plugin that increases player defense. This plugin is part of a Visual Studio project that demonstrates how to precompile plugins.
 * [CompleteWeaponDemo](https://github.com/TiberiumFusion/TTPlugins/tree/master/ExamplePlugins/Advanced/CompleteWeaponDemo)
