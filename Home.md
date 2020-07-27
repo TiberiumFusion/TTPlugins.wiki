@@ -42,7 +42,7 @@ These articles cover the process for creating typical plugins in rather complete
 
 ### ◆ Video Tutorials
 _More video tutorials are coming soon and will be added over time._
-* [Creating a Basic Plugin (Part 1)](https://www.youtube.com/watch?v=zHvO8qw-p1Q)
+* [Creating a Basic Plugin (Part 1: New Plugin from Scratch)](https://www.youtube.com/watch?v=zHvO8qw-p1Q)
 
 ***
 
