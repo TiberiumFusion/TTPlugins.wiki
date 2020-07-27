@@ -9,7 +9,7 @@ There are some pros and cons which you must consider before precompiling a plugi
 
 ### Major Benefits
 * You can embed resources in the plugin assembly, then retrieve them in your plugin code. This can be used to create custom items, weapons, NPCs, etc by embedding custom sprites in your plugin assembly.
-* If you choose to precompile your plugin with an IDE, you will benefit from the productivity features of your IDE. For example, Visual Studio will provide you will IntelliSense and xml code docs that will reduce the likelihood of typos or coding mistakes.
+* If you choose to precompile your plugin with an IDE, you will benefit from the productivity features of your IDE. For example, Visual Studio will provide you with IntelliSense and xml code docs that will reduce the likelihood of typos or coding mistakes.
 * Using a tool like ILMerge, you can merge external dependencies into your plugin's output assembly to ensure that those dependencies exist when your plugin is loaded into Terraria.
 
 ### Major Drawbacks
