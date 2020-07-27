@@ -23,7 +23,7 @@ public override void Initialize()
 }
 ```
 
-**TIP:** Ensure your plugin project is open in Visual Studio _before_ you test your plugin. That way, when the "pick a debugger" prompt appears, you can select the existing Visual Studio instance that already has your project loaded.
+**TIP:** Ensure your plugin project is open in Visual Studio _before_ you launch Terraria to test your plugin. That way, when the "pick a debugger" prompt appears, you can select the existing Visual Studio instance that already has your project loaded.
 
 ### Configuring for a debug launch
 In order for source code debugging to be available to your debugger, you must do the following:
