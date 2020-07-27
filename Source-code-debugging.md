@@ -41,7 +41,7 @@ In order for source code debugging to be available to your debugger, you must do
 
 ### Cleaning up
 * When you have resolved all issues in your plugin, don't forget to remove all calls to `System.Diagnostics.Debugger.Launch()`, especially if you plan to distribute your plugin. You will scare the user if Terraria suddenly freezes and the debugger prompt appears on their screen.
-* If you don't have a special Tweak List that's only for debugging, make sure you switch the **Plugin Compile Configuration** setting for your Tweak List back to **Release** mode.
+* If you _aren't_ using a special Tweak List that's only for debugging, make sure you switch the **Plugin Compile Configuration** setting for your Tweak List back to **Release** mode in Terraria Tweaker 2.
 
 ***
 
