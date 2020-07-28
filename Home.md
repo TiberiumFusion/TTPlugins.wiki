@@ -45,6 +45,7 @@ These articles cover the process for creating typical plugins in rather complete
 ### ◆ Video Tutorials
 _More video tutorials are coming soon and will be added over time._
 * [Creating a Basic Plugin (Part 1: New Plugin from Scratch)](https://www.youtube.com/watch?v=zHvO8qw-p1Q) (10m:30s)
+* [Creating a Basic Plugin (Part 2: Ingame Input and Persistent Savedata)](https://www.youtube.com/watch?v=dVP5g3cGY28) (14m:02s)
 
 ***
 
