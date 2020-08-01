@@ -26,6 +26,6 @@ The scale of your project will most likely be the deciding factor.
 ## How do I precompile my plugin?
 If you want to precompile your plugin, you will need to setup yourself up with an IDE that can build .NET Framework projects. Create a project, reference TTPlugins.dll, and add your plugin source code files, then build your project. That's all there is to it.
 
-If you would like to use Visual Studio, you can refer to the [Developing with Visual Studio]() topics, which demonstrates this process in detail.
+If you would like to use Visual Studio, you can refer to the [Developing with Visual Studio](https://github.com/TiberiumFusion/TTPlugins/wiki/Developing-with-Visual-Studio) topics, which demonstrates this process in detail.
 
 ***
