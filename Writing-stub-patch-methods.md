@@ -100,7 +100,7 @@ public void Update(int i) { /* code */ }
 ```
 If we want to access parameter `i` in our stub patch method, we would simply add `int i` to our patch method's parameters:
 ```C#
-public static void Update_MyPrefixPatch(int i) { /* code */ } // This method is defined in Terraria.Player
+public static void Update_MyPrefixPatch(int i) { /* code */ }
 ```
 **NOTE:** If you want to modify a parameter and it is a _value_ type (like the `int i` in the example above), then you need to `ref` the parameter, like so:
 ```C#
