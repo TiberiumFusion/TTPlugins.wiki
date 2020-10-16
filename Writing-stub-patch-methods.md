@@ -86,7 +86,7 @@ This is a third type of dynamic patch which modifies the individual instructions
 
 Harmony's transpilers do **not** allow you to directly modify the MSIL or metadata of the target method. Instead, the Harmony library provides an abstraction layer around the familiar `Emit` namespace, via its own `CodeInstruction` class. It is not Cecil, but the API is sufficient for manipulating any method's body to your plugin's needs. Transpilers are an advanced topic and are not explained here on the TTPlugins wiki. Please refer to the Harmony wiki pages on [Transpilers](https://harmony.pardeike.net/articles/patching-transpiler.html) and [`CodeInstruction`](https://harmony.pardeike.net/articles/patching-transpiler-codes.html).
 
-*NOTE:* Transpilers are available starting in version 1.1.0.0 of TTPlugins.
+**NOTE:** Transpilers are available starting in version 1.1.0.0 of TTPlugins.
 
 ***
 
