@@ -84,7 +84,7 @@ Postfix patches typically have a `void` return type. For advanced usage, other r
 ### Transpilers
 This is a third type of dynamic patch which modifies the individual instructions that constitute the body of the target method. If, for example, your plugin needs to change a 0 to a 1 in the middle of some method, you will need to use a transpiler.
 
-Harmony's transpilers do **not** allow you to directly modify the MSIL or metadata of the target method. Instead, the Harmony library provides an abstraction layer around the familiar `Emit` namespace, via its own `CodeInstruction` class. It is not Cecil, but the API is sufficiently capable for manipulating any method's body to your plugin's needs. Transpilers are an advanced topic and are not explained here on the TTPlugins wiki. Please refer to the Harmony wiki pages on [Transpilers](https://harmony.pardeike.net/articles/patching-transpiler.html) and [`CodeInstruction`](https://harmony.pardeike.net/articles/patching-transpiler-codes.html).
+Harmony's transpilers do **not** allow you to directly modify the MSIL or metadata of the target method. Instead, the Harmony library provides an abstraction layer around the familiar `Emit` namespace, via its own `CodeInstruction` class. It is not Cecil, but the API is sufficient for manipulating any method's body to your plugin's needs. Transpilers are an advanced topic and are not explained here on the TTPlugins wiki. Please refer to the Harmony wiki pages on [Transpilers](https://harmony.pardeike.net/articles/patching-transpiler.html) and [`CodeInstruction`](https://harmony.pardeike.net/articles/patching-transpiler-codes.html).
 
 ***
 
