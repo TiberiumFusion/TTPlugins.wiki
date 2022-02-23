@@ -15,7 +15,7 @@ Parameters:
 * `targetTypeFullName` - The full name of the `Type` that contains the target method. For example, `"Terraria.Player"`.
 * `targetMethodName` - The name of the target method that will be patched. For example, `"UpdateEquips"`.
 * `stubMethodName` - The name of the stub patch method _in the plugin class_ that will be patched onto the target method.
-* `patchLocation` - A value from [`HPatchLocation`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/5704b021-3e69-b474-b249-9d8a70861292.htm), any of `HPatchLocation.Prefix`, `HPatchLocation.Postifx`, `HPatchLocation.Transpiler`. Determines whether your stub patch method will be applied as a prefix or postfix patch.
+* `patchLocation` - A value from [`HPatchLocation`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/5704b021-3e69-b474-b249-9d8a70861292.htm), either `HPatchLocation.Prefix`, `HPatchLocation.Postifx`, or `HPatchLocation.Transpiler`. Determines whether your stub patch method will be applied as a prefix or postfix patch.
 
 Example usage:
 ```C#
