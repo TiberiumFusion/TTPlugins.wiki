@@ -1,4 +1,4 @@
-This article explains what precompiled plugins are why you might want to precompile your plugin.
+This article explains what precompiled plugins are and why you might want to precompile your plugin.
 
 ***
 
