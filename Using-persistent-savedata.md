@@ -40,7 +40,7 @@ You don't have to validate the top-level `<Savedata>` element. If `<Savedata>` e
 
 ### Viewing & editing persistent savedata
 
-With Terraria Tweaker 2, you can inspect and modify the persistent savedata stored for each plugin inside your Tweak Lists. For more information on this, please refer to the [Diagnosing errors & debugging]() article.
+With Terraria Tweaker 2, you can inspect and modify the persistent savedata stored for each plugin inside your Tweak Lists. This may aid in debugging during plugin development.
 
 ***
 
