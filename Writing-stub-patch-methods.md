@@ -217,8 +217,6 @@ Depending on the kind of functionality you want your plugin to achieve, you will
 
 To inspect the Terraria code, you can use a disassembly tool like [ILSpy](https://github.com/icsharpcode/ILSpy/) or a simpler reflector like the Visual Studio object browser.
 
-Getting familiar with the structure of Terraria can be a slow process and cannot be avoided. However, to help speed things up, you can refer to the [Useful patch targets]() article, which provides a list of methods that are good spots for a variety of patches.
-
 ***
 
 To better understand how to write patch methods and define patch operations, take a look at the [Example Plugins](https://github.com/TiberiumFusion/TTPlugins/tree/master/ExamplePlugins) and the [Harmony 2.0 Wiki](https://harmony.pardeike.net/articles/patching.html).
