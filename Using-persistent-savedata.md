@@ -29,14 +29,14 @@ To work with persistent savedata, you will use the the ["LINQ to XML"](https://d
 ```
 That `<Savedata>` tag (aka element), plus its content, equals your plugin's `Configuration.Savedata` `XElement`. You can put anything you want inside the `Savedata` element. The data inside will be maintained between Terraria launches.
 
-**NOTE:** Do _not_ rename the `Savedata` object to have a different tag name.
+**IMPORTANT:** Do _not_ rename the `Savedata` object to have a different tag name.
 
 ***
 
 ### Persistent savedata can be externally modified
-Using Terraria Tweaker 2's plugin manager, the end user can modify the persistent savedata of any plugin - aka the end user can corrupt your plugin's persistent savedata. So, when your plugin reads its persistent savedata, always check for null values and invalid data! Your plugin will crash very easily if it doesn't parse the XML in a safe manner.
+Using Terraria Tweaker 2's plugin manager, the end user can modify the persistent savedata of any plugin at their discretion. In other words, the end user can mismanage and corrupt your plugin's persistent savedata. So, when your plugin reads its persistent savedata, always check for null values and invalid data! Your plugin will crash easily if it doesn't parse the XML in a safe manner.
 
-You don't have to validate the top-level `<Savedata>` element. If `<Savedata>` element is missing, the plugin framework will generate a new one before providing it to your plugin.
+You don't have to validate the top-level `<Savedata>` element. If `<Savedata>` element is missing, the plugin framework will generate a new (empty) one before providing it to your plugin.
 
 ### Viewing & editing persistent savedata
 
