@@ -10,7 +10,7 @@ TTPlugins uses [Harmony 2.0](https://github.com/pardeike/Harmony/) for dynamic p
 * [Injections](https://harmony.pardeike.net/articles/patching-injections.html)
 * [Transpilers](https://harmony.pardeike.net/articles/patching-transpiler.html)
 
-TTPlugins only uses a subset of Harmony's features which includes prefix patches, postfix patches, and all variable injection options. Transpilers, finalizers, and prepare methods are currently not available in TTPlugins.
+TTPlugins only uses a subset of Harmony's features which includes prefix patches, postfix patches, transpiler patches, and all variable injection options. Finalizers and prepare methods are currently not available in TTPlugins.
 
 ***
 
