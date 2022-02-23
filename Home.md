@@ -2,7 +2,7 @@
 
 TTPlugins is the user plugin framework for Terraria Tweaker 2.3+. For a basic overview of this project, please see the [README](https://github.com/TiberiumFusion/TTPlugins/blob/master/README.md).
 
-This wiki is intended for plugin authors and explains how to write your own plugins.
+This wiki is intended for plugin authors and explains how to write your own plugins. It is assumed that you are familiar with Terraria Tweaker 2, which provides the facilities for creating, managing, and testing your plugins.
 
 ***
 
