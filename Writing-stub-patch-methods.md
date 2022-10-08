@@ -3,14 +3,14 @@ This section explains how to create stub patch methods & define patch operations
 ***
 
 ### Harmony
-TTPlugins uses [Harmony 2.0](https://github.com/pardeike/Harmony/) for dynamic patching. As such, when you write a patch method for you plugin, you are actually writing a Harmony stub method. Understanding how to write stub methods for Harmony is best explained by the [Harmony 2.0 wiki](https://harmony.pardeike.net/articles/patching.html). Specifically, these pages:
+TTPlugins uses [Harmony 2](https://github.com/pardeike/Harmony/) for dynamic patching. As such, when you write a patch method for you plugin, you are actually writing a Harmony stub method. Understanding how to write stub methods for Harmony is best explained by the [Harmony 2 wiki](https://harmony.pardeike.net/articles/patching.html). Specifically, these pages:
 * [Patching](https://harmony.pardeike.net/articles/patching.html)
 * [Prefix Methods](https://harmony.pardeike.net/articles/patching-prefix.html)
 * [Postfix Methods](https://harmony.pardeike.net/articles/patching-postfix.html)
 * [Injections](https://harmony.pardeike.net/articles/patching-injections.html)
 * [Transpilers](https://harmony.pardeike.net/articles/patching-transpiler.html)
 
-TTPlugins only uses a subset of Harmony's features which includes prefix patches, postfix patches, and all variable injection options. Finalizers and prepare methods are currently not available in TTPlugins.
+TTPlugins only exposes a subset of Harmony's features, which includes prefix patches, postfix patches, transpiler patches, and all variable injection options. Finalizers and reverse patches methods are currently not available in TTPlugins.
 
 ***
 
@@ -24,7 +24,7 @@ This long article covers both. Make sure you scroll all the way to the bottom to
 ***
 
 ### What is a stub patch method?
-Stub patch methods are methods of custom code which will be either prepended (prefixed) or appended (postfixed) onto existing methods inside Terraria. To get some custom code to execute inside Terraria, you write a stub patch method in your plugin and use `CreateHPatchOperation()` to tell the plugin framework where you want to apply your patch method. You can create as many stub patch methods as your plugins needs.
+Stub patch methods are specially-designated methods within your plugin which will be either prepended onto (prefixed), appended onto (postfixed), or interweaved with (transpiled) existing methods inside Terraria. To get your code to execute inside Terraria, you write a stub patch method in your plugin and use `CreateHPatchOperation()` to tell the plugin framework where you want to apply your patch method. You can create as many stub patch methods as your plugin needs.
 
 **IMPORTANT:** All stub patch methods must be `static`!
 
