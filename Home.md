@@ -2,7 +2,13 @@
 
 TTPlugins is the user plugin framework for Terraria Tweaker 2.3+. For a basic overview of this project, please see the [README](https://github.com/TiberiumFusion/TTPlugins/blob/master/README.md).
 
-This wiki is intended for plugin authors and explains how to write your own plugins. It is assumed that you are familiar with Terraria Tweaker 2, which provides the facilities for creating, managing, and testing your plugins.
+**This wiki is intended for plugin authors and explains how to write your own plugins.**
+
+It is assumed that you are familiar with the following:
+* Version 5.0 of the C# language and the versions of the .NET Framework used by the software below
+* Terraria Tweaker 2, which targets .NET Framework 4.5.2 and provides the facilities for creating, managing, and applying your plugins
+* Terraria itself, which targets the .NET Framework 4.0 Client Profile and is built upon XNA 4.0
+* The disassembly tool of your choice, such as [ILSpy](https://github.com/icsharpcode/ILSpy)
 
 ***
 
