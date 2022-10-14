@@ -22,31 +22,31 @@ There are 4 Security Levels available to the user. Security Levels work by restr
 
 ### Level 1
 This is the baseline Security Level that protects the plugin framework. The restrictions in this level are always in effect and cannot be disabled.
-* Disallows usage of the entire `com.tiberiumfusion` namespace, excluding `com.tiberiumfusion.ttplugins.HarmonyPlugins`
-* Disallows usage of the entire `HarmonyLib` namespace
+* Disallows use of the types in the `com.tiberiumfusion` namespace which are external to TTPlugins. Specifically, only types in `com.tiberiumfusion.ttplugins.HarmonyPlugins` are allowed.
+* Disallows use of most types in the `HarmonyLib` namespace. `CodeInstruction` and `CodeInstructionExtensions` are the only types allowed, as required by transpiler patches.
 
 ### Level 2
 This level restricts the most common ways of loading and executing unauthorized code. If your plugin is not compliant with this Security Level, you should seriously question the kind of power you are giving your plugin.
-* Includes everything from Level 1
-* Disallows usage of the entire `Mono.Cecil` namespace
-* Disallows usage of `System.AppDomain`, `System.AppDomainSetup`, `System.AppDomainManager`, and `System.AppDomainInitializer` types
-* Disallows usage of the `System.Reflection.Assembly` Load methods, including `Load`, `LoadFile`, `LoadFrom`, `LoadWithPartialName`, `ReflectionOnlyLoad`, `ReflectionOnlyLoadFrom`, and `UnsafeLoadFrom`
-* Disallows usage of the entire `System.CodeDom` namespace
+* _Includes everything from Level 1_
+* Disallows use of all types in the `Mono.Cecil` namespace
+* Disallows use of `System.AppDomain`, `System.AppDomainSetup`, `System.AppDomainManager`, and `System.AppDomainInitializer` types
+* Disallows use of the `System.Reflection.Assembly` Load methods, including `Load`, `LoadFile`, `LoadFrom`, `LoadWithPartialName`, `ReflectionOnlyLoad`, `ReflectionOnlyLoadFrom`, and `UnsafeLoadFrom`
+* Disallows use of all types in the `System.CodeDom` namespace
 
 ### Level 3
 This is the default Security Level and restricts the most common ways of read/writing files and connecting to the internet. If your plugin legitimately needs to connect to the internet or manage files on the user's drives, you should explain exactly what your plugin is doing to the user.
-* Includes everything from Level 2
-* Disallows usage of the entire `System.IO` namespace, including `MemoryStream`
-* Disallows usage of the entire `System.Net` namespace
-* Disallows usage of the entire `System.Web` namespace
+* _Includes everything from Level 2_
+* Disallows use of most types in the `System.IO` namespace. `MemoryStream` is the only type allowed.
+* Disallows use of all types in the `System.Net` namespace
+* Disallows use of all types in the `System.Web` namespace
 
 ### Level 4
 This is the maximum Security Level, which completely denies any & all use of Reflection. Users may pick this level when trying out new plugins that they do not fully trust. If your plugin is not compliant with Security Level 4, the cautious user may simply discard your plugin.
-* Includes everything from Level 3
-* Disallows usage of the entire `System.Reflection` namespace
+* _Includes everything from Level 3_
+* Disallows use of all types in the `System.Reflection` namespace
 
 ## Testing your plugin's Security Level compliance
-Using Terraria Tweaker 2, you can test your plugin against all four Security Levels and receive a detailed report of any violations. Exact line numbers for violations will be provided in the report, if available. To get exact line numbers with a precompiled plugin assembly, first compile it without optimizations and then include its PDB file when you copy it to your Plugins folder.
+Using Terraria Tweaker 2, you can test your plugin against all four Security Levels and receive a detailed report of any violations. Exact line numbers for violations will be provided in the report, if available. To get exact line numbers with a precompiled plugin assembly, first compile it without optimizations and then copy its PDB file to your Plugins folder alongside the compiled DLL.
 
 ◆ First, launch Terraria Tweaker 2 and open the Plugin Manager (click Plugins from the sidebar or the Plugin Manager button while editing a Tweak List).
 
@@ -56,9 +56,9 @@ Using Terraria Tweaker 2, you can test your plugin against all four Security Lev
 
 ◆ The test window will open, run tests, and display a report. Exact line numbers will be provided, if available, for any violations.
 
-![Step 2 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/securitycompliance/step2.png)
+![Step 2 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/securitycompliance/step2_new.png)
 
-_This example plugin uses a `MemoryStream`, and thus violates Security Level 3, but is otherwise compatible with Levels 1 and 2. Even though this plugin does not violate any of the Level 4 specific tests, it will not run under Level 4 because Level 4 includes every level below it._
+_This example plugin accesses `AppDomain.CurrentDomain` and thus violates Security Level 2, but is otherwise compatible with Levels 1, 3, and 4. Even though this plugin does not violate any of the Level 3 or Level 4 specific tests, it will not run under Level 3 and Level 4 because each level includes the security restrictions of the levels below it._
 
 ◆ If you are using Terraria Tweaker 2's included code editor, you can quickly test your plugin while you are writing code, using the **Test** button in the toolbar.
 
@@ -78,4 +78,4 @@ Remember: Security Levels exist to provide users will additional control over pa
 ***
 
 ## Next
-Read the [Diagnosing errors & debugging]() article to learn strategies for identifying and fixing errors in your plugin.
+Read the [Diagnosing errors & debugging]() _(pending)_ article to learn strategies for identifying and fixing errors in your plugin.
