@@ -12,7 +12,7 @@ These steps are shown with Visual Studio 2017, but you can use any IDE you like,
 
 If you do not have Visual Studio, you can download the Community edition from [the Visual Studio website](https://visualstudio.microsoft.com/). There are also various getting started materials on the Visual Studio website that are helpful for beginners.
 
-◆ Open the New Project wizard (File -> New -> Project) and pick the Class Library (.NET Framework) template. Enter a name & location for your plugin project. It is recommended to target to .NET 4.5.2, which is the version that TTPlugins is compiled against; however, any 4.x version will work fine. Click OK to create the solution and project.
+◆ Open the New Project wizard (File -> New -> Project) and pick the Class Library (.NET Framework) template. Enter a name & location for your plugin project, and choose a CLR 4 release of the .NET Framework to target. It is recommended to [target .NET 4.5.2](https://www.microsoft.com/en-us/download/details.aspx?id=42637), which is the version that TTPlugins is compiled against and is either present or superseded on most users' PCs. Click OK to create the solution and project.
 
 ![Step 1 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step1.png)
 
