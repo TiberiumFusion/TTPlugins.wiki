@@ -2,13 +2,13 @@
 
 ***
 
-These helpers are located in the nested [`HHelpers.AssetHandling`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/2f237489-754b-a79f-c8a2-a46f243567c7.htm) class and deal with XNA assets, such as `Texture2D`.
+These helpers are located in the nested [`HHelpers.AssetHandling`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/T_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_AssetHandling.htm) class and deal with XNA assets, such as `Texture2D`.
 
 **All helper methods are `static`.**
 
 ***
 
-### _Method_ `Texture2D`[`CreateTexture2DFromImageBytes`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/13ed8662-33c5-88e3-a3fb-4e4d01d9fbdb.htm)`(byte[] imageBytes, GraphicsDevice graphicsDevice, bool doPremultiply = false, Vector4? gammaCorrection = null)`
+### _Method_ `Texture2D`[`CreateTexture2DFromImageBytes`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_AssetHandling_CreateTexture2DFromImageBytes.htm)`(byte[] imageBytes, GraphicsDevice graphicsDevice, bool doPremultiply = false, Vector4? gammaCorrection = null)`
 Creates a new `Texture2D` from the provided `byte[] imageBytes`. The contents of `imageBytes` must be a JPG, PNG, or GIF image. Internally uses `Texture2D.FromStream()`. This helper is particularly useful under plugin Security Level 3 or higher, which prohibits the use of all `System.IO` types, including `Stream`s.
 
 Optional parameters:
@@ -34,12 +34,12 @@ public static void LoadPluginAssets(Terraria.Main __instance)
 }
 ```
 **This method has overloads:**
-* `Texture2D`[`CreateTexture2DFromImageBytes`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/fa3b1f4e-1185-82dd-9f06-ed4df0c2c2e9.htm)`(byte[] imageBytes, GraphicsDevice graphicsDevice, int width, int height, bool zoom, bool doPremultiply = false, Vector4? gammaCorrection = null)`
+* `Texture2D`[`CreateTexture2DFromImageBytes`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_AssetHandling_CreateTexture2DFromImageBytes_1.htm)`(byte[] imageBytes, GraphicsDevice graphicsDevice, int width, int height, bool zoom, bool doPremultiply = false, Vector4? gammaCorrection = null)`
   * Adds the `width`, `height`, and `zoom` parameters. These parameters are mirrored directly to `Texture2D.FromStream()`'s `width`, `height`, and `zoom` parameters. Setting `width` and `height` allows you to change the dimensions of the created `Texture2D`. The definition of `zoom` is somewhat ambigious; quoted from the XNA docs: _"Control the aspect ratio when zooming (scaling); set to false to maintain a constant aspect ratio, true otherwise"_.
 
-**TIP:** If you precompiled your plugin and you embedded JPG, PNG, or GIF files in the output assembly, you can use [`GetPluginAssemblyResourceBytes()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/62250630-4657-5497-1ffb-c0c609ac4a3e.htm) to retrieve the bytes of those embedded assets. See [Helpful inherited members]() for more information.
+**TIP:** If you precompiled your plugin and you embedded JPG, PNG, or GIF files in the output assembly, you can use [`GetPluginAssemblyResourceBytes()`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HPlugin_GetPluginAssemblyResourceBytes.htm) to retrieve the bytes of those embedded assets. See [Helpful inherited members]() for more information.
 
-### _Method_ `void`[`PremultiplyTexture`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/7157e40e-2606-5d05-597f-48e16e00d9e6.htm)`(Texture2D texture)`
+### _Method_ `void`[`PremultiplyTexture`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_AssetHandling_PremultiplyTexture.htm)`(Texture2D texture)`
 Premultiplies the color channels of the provided `texture`. Should only be used on non-premultiplied textures. This is only useful on PNGs and GIFs with partial transparency (think gradients). Common image editors like Photoshop save PNGs and GIFs with straight or indexed color, which is non-premultiplied. JPGs do not have transparency and will experience no change when premultiplied.
 
 Example usage:
@@ -48,7 +48,7 @@ Texture2D tex = /* code */;
 HHelpers.AssetHandling.PremultiplyTexture(tex); // tex is now premultiplied
 ```
 
-### _Method_ `void`[`GammaCorrectTexture`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4730d3c7-2001-e60b-aa54-8a3315b35642.htm)`(Texture2D texture, Vector4 gammaPower)`
+### _Method_ `void`[`GammaCorrectTexture`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_AssetHandling_GammaCorrectTexture.htm)`(Texture2D texture, Vector4 gammaPower)`
 Performs gamma correction on the specified `texture`. Gamma correction is performed individually for each color channel, where `gammaPower.X` modulates the red channel, `gammaPower.Y` modulates the green channel, `gammaPower.Z` modulates the blue channel, and `gammaPower.W` modulates the alpha channel. The modulation formula is: `newValue = Math.Pow(oldValue, 1.0 / gammaPower)`.
 
 Example usage:
