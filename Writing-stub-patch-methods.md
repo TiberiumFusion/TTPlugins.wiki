@@ -17,7 +17,7 @@ TTPlugins only exposes a subset of Harmony's features, which includes prefix pat
 ## Patch method checklist
 Actually changing Terraria's code requires two things:
 1. A `static` stub patch method somewhere in your plugin's class
-2. Calling [`CreateHPatchOperation()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4b535c4a-b401-ebdb-f226-059cf7226a20.htm) on your plugin to tell the plugin framework what you want to patch and how you want to patch it.
+2. Calling [`CreateHPatchOperation()`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/Overload_com_tiberiumfusion_ttplugins_HarmonyPlugins_HPlugin_CreateHPatchOperation.htm) on your plugin to tell the plugin framework what you want to patch and how you want to patch it.
 
 This long article covers both. Make sure you scroll all the way to the bottom to read about using `CreateHPatchOperation()` correctly!
 
@@ -148,7 +148,7 @@ public static void Update_MyPrefixPatch(ref float ___itemGrabSpeed)
 	___itemGrabSpeed = 3f;
 }
 ```
-**NOTE:** TTPlugins provides a static [`HHelpers`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/1dffc343-7d20-41a3-421a-6f02aa2332c6.htm) class which contains helper methods for reading and writing to non-public fields & properties with Reflection. This will be more practical if you need to access many fields and don't want to clutter your patch method with 20+ ___params. For more information on the `HHelpers` class, please refer to the article [Helper methods]().
+**NOTE:** TTPlugins provides a static [`HHelpers`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/T_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers.htm) class which contains helper methods for reading and writing to non-public fields & properties with Reflection. This will be more practical if you need to access many fields and don't want to clutter your patch method with 20+ ___params. For more information on the `HHelpers` class, please refer to the article [Helper methods]().
 
 ### Getting the return value of the original method
 By adding a parameter named `__result` to your patch method, you can access the return value from the original method. You can simply read the return value, or alter it to be something different. **Make sure the type of the __result parameter matches the original method's return type or can be cast to it!**
@@ -172,7 +172,7 @@ public static void CanAcceptItemIntoInventory_MyPostfixPatch(ref bool __result)
 ***
 
 ## Defining patch operations
-Creating a stub patch method is only half of the recipe. You must also use one of the [`CreateHPatchOperation()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4b535c4a-b401-ebdb-f226-059cf7226a20.htm) overloads to tell the plugin framework how you want to apply your stub patch method. If you want to look at all the overloads, you can [view them here](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4b535c4a-b401-ebdb-f226-059cf7226a20.htm). Otherwise, you can simply use the most convenient overload that will work in 99% of all situations:
+Creating a stub patch method is only half of the recipe. You must also use one of the [`CreateHPatchOperation()`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/Overload_com_tiberiumfusion_ttplugins_HarmonyPlugins_HPlugin_CreateHPatchOperation.htm) overloads to tell the plugin framework how you want to apply your stub patch method. Typically, you will want to use [the most convenient overload](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HPlugin_CreateHPatchOperation_5.htm), which will work in 99% of all situations:
 
 ```C#
 protected void CreateHPatchOperation(
@@ -190,7 +190,7 @@ protected void CreateHPatchOperation(
 * `patchLocation` - Either `HPatchLocation.Prefix`, `HPatchLocation.Postfix`, or `HPatchLocation.Transpiler`.
 * `patchPriority` - Optional parameter. Can be used to order multiple patches on the target method. See [the Harmony Wiki](https://harmony.pardeike.net/articles/priorities.html) for more information.
 
-Each time you call `CreateHPatchOperation()`, you are defining a single patch operation for the plugin framework to perform. The best place to create your patch operations is in your plugin's [`PrePatch()`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/aa2f948e-71a2-5567-7b2e-6c3bb6894432.htm) method.
+Each time you call `CreateHPatchOperation()`, you are defining a single patch operation for the plugin framework to perform. The best place to create your patch operations is in your plugin's [`PrePatch()`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HPlugin_PrePatch.htm) method.
 
 Example:
 ```C#
