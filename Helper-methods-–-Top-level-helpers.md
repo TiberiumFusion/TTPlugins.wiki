@@ -2,13 +2,13 @@
 
 ***
 
-These helpers are located directly in the [`HHelpers`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/1dffc343-7d20-41a3-421a-6f02aa2332c6.htm) class and are mostly methods which use Reflection to find, access, and manipulate types & members in a way that is compliant with all plugin security levels.
+These helpers are located directly in the [`HHelpers`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/T_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers.htm) class and are mostly methods which use Reflection to find, access, and manipulate types & members in a way that is compliant with all plugin security levels.
 
 **All helper methods are `static`.**
 
 ***
 
-### _Method_ `bool`[`TryGetTerrariaType`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/09258bdd-fd56-8e0c-a44e-09168a491083.htm)`(string typeFullName, out Type result)`
+### _Method_ `bool`[`TryGetTerrariaType`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_TryGetTerrariaType.htm)`(string typeFullName, out Type result)`
 Retrieves the `Type` inside the Terraria assembly with the specified full name. If the `Type` was found, it is assigned to `result` and the method returns `true`. If the `Type` was not found, `result` is set to `null` and the method returns `false`.
 
 Example usage:
@@ -17,7 +17,7 @@ Type typePlayer = null;
 bool wasFound = HHelpers.TryGetTerrariaType("Terraria.Player", out typePlayer);
 ```
 
-### _Method_ `bool`[`TryGetReLogicType`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/f00786eb-13c2-8a2a-9f49-17c005e602ca.htm)`(string typeFullName, out Type result)`
+### _Method_ `bool`[`TryGetReLogicType`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_TryGetReLogicType.htm)`(string typeFullName, out Type result)`
 Retrieves the `Type` inside the proprietary ReLogic assembly with the specified full name. If the `Type` was found, it is assigned to `result` and the method returns `true`. If the `Type` was not found, `result` is set to `null` and the method returns `false`.
 
 Example usage:
@@ -26,7 +26,7 @@ Type typeDynamicSpriteFont = null;
 bool wasFound = HHelpers.TryGetReLogicType("ReLogic.Graphics.DynamicSpriteFont", out typeDynamicSpriteFont);
 ```
 
-### _Method_ `bool`[`TryGetXNAType`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/5a9d8dfd-382f-7154-c645-411ffb15d4e0.htm)`(string typeFullName, out Type result)`
+### _Method_ `bool`[`TryGetXNAType`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_TryGetXNAType.htm)`(string typeFullName, out Type result)`
 Retrieves the `Type` inside the any of the loaded XNA assemblies with the specified full name. If the `Type` was found, it is assigned to `result` and the method returns `true`. If the `Type` was not found, `result` is set to `null` and the method returns `false`.
 
 Example usage:
@@ -35,7 +35,7 @@ Type typeVector4 = null;
 bool wasFound = HHelpers.TryGetXNAType("Microsoft.Xna.Framework.Vector4", out typeVector4);
 ```
 
-### _Method_ `bool`[`IsTypeInTerrariaAssembly`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/a2719cd5-5419-2df7-730b-a355d67cb5b8.htm)`(Type type)`
+### _Method_ `bool`[`IsTypeInTerrariaAssembly`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_IsTypeInTerrariaAssembly.htm)`(Type type)`
 Checks if the specified `Type` is declared inside the Terraria assembly. Returns `true` or `false`.
 
 Example usage:
@@ -43,7 +43,7 @@ Example usage:
 HHelpers.IsTypeInTerrariaAssembly(typeof(Terraria.Player)); // true
 ```
 
-### _Method_ `bool`[`IsTypeInReLogicAssembly`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/c827d108-3fb5-9baa-48d3-d29701619496.htm)`(Type type)`
+### _Method_ `bool`[`IsTypeInReLogicAssembly`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_IsTypeInReLogicAssembly.htm)`(Type type)`
 Checks if the specified `Type` is declared inside the proprietary ReLogic assembly. Returns `true` or `false`.
 
 Example usage:
@@ -51,7 +51,7 @@ Example usage:
 HHelpers.IsTypeInReLogicAssembly(typeof(ReLogic.Graphics.DynamicSpriteFont)); // true
 ```
 
-### _Method_ `bool`[`IsTypeInAnyXNAAssembly`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/8d5be1e6-e8f4-b123-7cd8-aca0565923b1.htm)`(Type type)`
+### _Method_ `bool`[`IsTypeInAnyXNAAssembly`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_IsTypeInAnyXNAAssembly.htm)`(Type type)`
 Checks if the specified `Type` is declared inside any of the loaded XNA assemblies. Returns `true` or `false`.
 
 Example usage:
@@ -59,7 +59,7 @@ Example usage:
 HHelpers.IsTypeInAnyXNAAssembly(typeof(Microsoft.Xna.Framework.Vector4)); // true
 ```
 
-### _Method_ `object`[`ActivateInstanceUsingFirstConstructor`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/490a9b8a-9e3b-1722-fc93-cdfc6a121882.htm)`(Type type, object[] ctorParams = null)`
+### _Method_ `object`[`ActivateInstanceUsingFirstConstructor`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_ActivateInstanceUsingFirstConstructor.htm)`(Type type, object[] ctorParams = null)`
 Creates and returns an instance of the specified `Type` using the first found constructor. If the specified `Type` is not in the Terraria, ReLogic, or XNA assemblies, an exception is thrown. The `ctorParams` parameter is optional and allows you to supply parameters for the constructor via an `object[]`. Parameter count, order, and type must _exactly_ match the constructor's parameters. This method is particularly useful for instantiating types that have a non-public constructor.
 
 Example usage:
@@ -67,7 +67,7 @@ Example usage:
 var localizedText = HHelpers.ActivateInstanceUsingFirstConstructor("Terraria.Localization.LocalizedText", new object[] { "ItemName_001", "I am an item." });
 ```
 
-### _Method_ `object`[`GetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/62467cd0-4459-d4d6-7820-ad30c282e7a1.htm)`(string fieldName, object sourceObject)`
+### _Method_ `object`[`GetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_GetFieldValueWithReflection_1.htm)`(string fieldName, object sourceObject)`
 Gets the value of the field specified by `fieldName` belonging to the provided `sourceObject` using Reflection. If the type of `sourceObject` is not defined in the Terraria, ReLogic, or XNA assemblies, an exception will be thrown. This helper is particularly useful if you want your plugin to be compliant with plugin Security Level 4, which prohibits plugin code from directly using Reflection.
 
 Example usage:
@@ -76,9 +76,9 @@ Terraria.Player player = /* code */;
 int numberOfTorchAttacks = HHelpers.GetFieldValueWithReflection("numberOfTorchAttacks", player);
 ```
 **This method has overloads:**
-* `object`[`GetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/343798ac-0e7e-1e71-9a63-f07adff89862.htm)`(Type type, string fieldName, object sourceObject)`
+* `object`[`GetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_GetFieldValueWithReflection_2.htm)`(Type type, string fieldName, object sourceObject)`
   * Finds the specified `fieldName` on the specified `type`, instead of on `typeof(sourceObject)`
-* `object`[`GetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/d89571f0-740f-c7c2-5dec-877a879e85ee.htm)`(FieldInfo field, object sourceObject)`
+* `object`[`GetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_GetFieldValueWithReflection.htm)`(FieldInfo field, object sourceObject)`
   * Uses the provided `FieldInfo field` to access `sourceObject`
 
 **TIP:** You can use the `Type type, string fieldName, object sourceObject` overload to get the value of `static` fields, like this:
@@ -86,7 +86,7 @@ int numberOfTorchAttacks = HHelpers.GetFieldValueWithReflection("numberOfTorchAt
 int toolTipDistance = HHelpers.GetFieldValueWithReflection(typeof(Terraria.Main), "toolTipDistance", null);
 ```
 
-### _Method_ `void`[`SetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/6d2c93d8-ae4f-f172-dc27-3796681825e1.htm)`(string fieldName, object sourceObject, object newFieldValue)`
+### _Method_ `void`[`SetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_SetFieldValueWithReflection_1.htm)`(string fieldName, object sourceObject, object newFieldValue)`
 Sets the value of the field specified by `fieldName` to the value specified by `newFieldValue` for the provided `sourceObject` using Reflection. If the type of `sourceObject` is not defined in the Terraria, ReLogic, or XNA assemblies, an exception will be thrown. This helper is particularly useful if you want your plugin to be compliant with plugin Security Level 4, which prohibits plugin code from directly using Reflection.
 
 Example usage:
@@ -95,9 +95,9 @@ Terraria.Player player = /* code */;
 HHelpers.SetFieldValueWithReflection("numberOfTorchAttacks", player, 100);
 ```
 **This method has overloads:**
-* `void`[`SetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/28d15c6b-9ab5-2b83-2c75-23707f5f2d62.htm)`(Type type, string fieldName, object sourceObject, object newFieldValue)`
+* `void`[`SetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_SetFieldValueWithReflection_2.htm)`(Type type, string fieldName, object sourceObject, object newFieldValue)`
   * Finds the specified `fieldName` on the specified `type`, instead of on `typeof(sourceObject)`
-* `void`[`SetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/ce66dc6f-1545-8a9f-ffd6-da52a3daea6e.htm)`(FieldInfo field, object sourceObject, object newFieldValue)`
+* `void`[`SetFieldValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_SetFieldValueWithReflection.htm)`(FieldInfo field, object sourceObject, object newFieldValue)`
   * Uses the provided `FieldInfo field` to operate on `sourceObject`
 
 **TIP:** You can use the `Type type, string fieldName, object sourceObject, object newFieldValue` overload to set the value of `static` fields, like this:
@@ -105,7 +105,7 @@ HHelpers.SetFieldValueWithReflection("numberOfTorchAttacks", player, 100);
 HHelpers.SetFieldValueWithReflection(typeof(Terraria.Main), "toolTipDistance", null, 10);
 ```
 
-### _Method_ `object`[`GetPropertyValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4b8d7283-85e7-425f-b937-224db9947935.htm)`(string propertyName, object sourceObject)`
+### _Method_ `object`[`GetPropertyValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_GetPropertyValueWithReflection_1.htm)`(string propertyName, object sourceObject)`
 Gets the value of the property specified by `propertyName` belonging to the provided `sourceObject` using Reflection. If the type of `sourceObject` is not defined in the Terraria, ReLogic, or XNA assemblies, an exception will be thrown. This helper is particularly useful if you want your plugin to be compliant with plugin Security Level 4, which prohibits plugin code from directly using Reflection.
 
 Example usage:
@@ -114,9 +114,9 @@ Terraria.Localization.LocalizedText localizedText = /* code */;
 string localizedText = HHelpers.GetPropertyValueWithReflection("Value", localizedText);
 ```
 **This method has overloads:**
-* `object`[`GetPropertyValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/0e6cb44f-4426-7433-8388-8d5b80a871cb.htm)`(Type type, string propertyName, object sourceObject)`
+* `object`[`GetPropertyValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_GetPropertyValueWithReflection_2.htm)`(Type type, string propertyName, object sourceObject)`
   * Finds the specified `propertyName` on the specified `type`, instead of on `typeof(sourceObject)`
-* `object`[`GetPropertyValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/c52f832b-d619-670c-b8f2-53bc3b1d23eb.htm)`(PropertyInfo property, object sourceObject)`
+* `object`[`GetPropertyValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_GetPropertyValueWithReflection.htm)`(PropertyInfo property, object sourceObject)`
   * Uses the provided `PropertyInfo field` to access `sourceObject`
 
 **TIP:** You can use the `Type type, string propertyName, object sourceObject` overload to get the value of `static` properties, like this:
@@ -124,7 +124,7 @@ string localizedText = HHelpers.GetPropertyValueWithReflection("Value", localize
 int GameMode = HHelpers.GetFieldValueWithReflection(typeof(Terraria.Main), "GameMode", null);
 ```
 
-### _Method_ `void`[`SetPropertyValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/4bf043aa-4476-38f1-83ac-d9435ab112c2.htm)`(string propertyName, object sourceObject, object newPropertyValue)`
+### _Method_ `void`[`SetPropertyValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_SetPropertyValueWithReflection_1.htm)`(string propertyName, object sourceObject, object newPropertyValue)`
 Sets the value of the property specified by `propertyName` to the value specified by `newPropertyValue` for the provided `sourceObject` using Reflection. If the type of `sourceObject` is not defined in the Terraria, ReLogic, or XNA assemblies, an exception will be thrown. This helper is particularly useful if you want your plugin to be compliant with plugin Security Level 4, which prohibits plugin code from directly using Reflection.
 
 Example usage:
@@ -133,9 +133,9 @@ Terraria.Localization.LocalizedText localizedText = /* code */;
 HHelpers.SetPropertyValueWithReflection("Value", localizedText, "I am some text");
 ```
 **This method has overloads:**
-* `object`[`SetPropertyValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/fe10c72b-4ba6-cf48-051b-dad76b28c6cc.htm)`(Type type, string propertyName, object sourceObject, object newPropertyValue)`
+* `object`[`SetPropertyValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_SetPropertyValueWithReflection_2.htm)`(Type type, string propertyName, object sourceObject, object newPropertyValue)`
   * Finds the specified `propertyName` on the specified `type`, instead of on `typeof(sourceObject)`
-* `object`[`SetPropertyValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/d23fd507-e93e-5406-308b-f06464ec72ae.htm)`(PropertyInfo property, object sourceObject, object newPropertyValue)`
+* `object`[`SetPropertyValueWithReflection`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_SetPropertyValueWithReflection.htm)`(PropertyInfo property, object sourceObject, object newPropertyValue)`
   * Uses the provided `PropertyInfo field` to access `sourceObject`
 
 **TIP:** You can use the `Type type, string propertyName, object sourceObject, object newPropertyValue` overload to set the value of `static` properties, like this:
@@ -143,7 +143,7 @@ HHelpers.SetPropertyValueWithReflection("Value", localizedText, "I am some text"
 HHelpers.SetPropertyValueWithReflection(typeof(Terraria.Main), "GameMode", null, 1);
 ```
 
-### _Method_ `Assembly[]`[`GetAssembliesInCurrentAppDomain`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/285ef644-a407-800d-6bd5-ea7103cb46c7.htm)`()`
+### _Method_ `Assembly[]`[`GetAssembliesInCurrentAppDomain`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_GetAssembliesInCurrentAppDomain.htm)`()`
 Returns an array of all loaded `Assembly`s. This method simply wraps `AppDomain.CurrentDomain.GetAssemblies()` and is particularly useful under plugin Security Level 2 or greater, which prohibits plugins from directly accessing `AppDomain`.
 
 Example usage:
