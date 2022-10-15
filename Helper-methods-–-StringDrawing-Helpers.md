@@ -2,13 +2,13 @@
 
 ***
 
-These helpers are located in the nested [`HHelpers.StringDrawing`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/26cc62a3-2ee0-d4e3-31a3-3209ef7e26c9.htm) class and assist in drawing text with ReLogic's subclassed `DynamicSpriteFont` type.
+These helpers are located in the nested [`HHelpers.StringDrawing`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/T_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_StringDrawing.htm class and assist in drawing text with ReLogic's subclassed `DynamicSpriteFont` type.
 
 **All helper methods are `static`.**
 
 ***
 
-### _Method_ `void`[`DrawString`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/0524cd3b-9768-22c9-e9ef-7723df02d8b5.htm)`(SpriteBatch spriteBatch, ReLogic.Graphics.DynamicSpriteFont relogicDynamicSpriteFont, string text, Vector2 position, Color baseColor, float rotation, Vector2 origin, Vector2 baseScale, float maxWidth = -1f)`
+### _Method_ `void`[`DrawString`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_StringDrawing_DrawString.htm)`(SpriteBatch spriteBatch, ReLogic.Graphics.DynamicSpriteFont relogicDynamicSpriteFont, string text, Vector2 position, Color baseColor, float rotation, Vector2 origin, Vector2 baseScale, float maxWidth = -1f)`
 Draws some text using a `ReLogic.Graphics.DynamicSpriteFont` (as opposed to a normal `SpriteFont`).
 
 Parameters:
@@ -36,14 +36,14 @@ HHelpers.StringDrawing.DrawString(Terraria.Main.spriteBatch,
 
 **TIP:** If your code produces a _"type of ReLogic.Graphics.DynamicSpriteFont is not the same as type of ReLogic.Graphics.DynamicSpriteFont"_ error when you use this method, you will need to create a type-fixed copy of the `ReLogic.Graphics.DynamicSpriteFont` you are trying to use. See `TryCreateTypeFixedDynamicSpriteFontFromExisting()`.
 
-### _Method_ `void`[`DrawStringWithShadow`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/f3e57dcd-71d0-8aee-c3a4-4e20d2cb985f.htm)`(SpriteBatch spriteBatch, ReLogic.Graphics.DynamicSpriteFont relogicDynamicSpriteFont, string text, Vector2 position, Color baseColor, float rotation, Vector2 origin, Vector2 baseScale, float maxWidth = -1f, float spread = 2f, Color? shadowColor = null)`
+### _Method_ `void`[`DrawStringWithShadow`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_StringDrawing_DrawStringWithShadow.htm)`(SpriteBatch spriteBatch, ReLogic.Graphics.DynamicSpriteFont relogicDynamicSpriteFont, string text, Vector2 position, Color baseColor, float rotation, Vector2 origin, Vector2 baseScale, float maxWidth = -1f, float spread = 2f, Color? shadowColor = null)`
 Draws some shadowed text using a `ReLogic.Graphics.DynamicSpriteFont` (as opposed to a normal `SpriteFont`). This method has almost the exact same parameters as `DrawString()`, so refer to the above section for information on those.
 
 Additional parameters (compared to `DrawString()`):
 * (Optional) `spread` - Controls how large the text's shadow is.
 * (Optional) `shadowColor` - The color of the text's shadow. Set to null to use the default black color.
 
-### _Method_ `bool`[`TryCreateTypeFixedDynamicSpriteFontFromExisting`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/1aef1644-91c1-f96d-2b7d-cc08836ba27f.htm)`(string fontFieldName, out ReLogic.Graphics.DynamicSpriteFont result)`
+### _Method_ `bool`[`TryCreateTypeFixedDynamicSpriteFontFromExisting`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers_StringDrawing_TryCreateTypeFixedDynamicSpriteFontFromExisting.htm)`(string fontFieldName, out ReLogic.Graphics.DynamicSpriteFont result)`
 Creates a type-fixed copy of the `ReLogic.Graphics.DynamicSpriteFont` specified by field name in the `Terraria.GameContent.FontAssets` type. In some rare circumstances, plugin code may not execute in the same context as the rest of Terraria, which causes errors like _"type xyz is not the same as type xyz"_. In those situations, you can use this method to create a "type-fixed" version of an existing `ReLogic.Graphics.DynamicSpriteFont` from `Terraria.GameContent.FontAssets` within the plugin's context. The type-fixed object will then work with the `DrawString()` helper methods.
 
 Parameters:
