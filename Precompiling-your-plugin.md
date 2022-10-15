@@ -13,7 +13,8 @@ There are some pros and cons which you must consider before precompiling a plugi
 * Using a tool like ILMerge, you can merge external dependencies into your plugin's output assembly to ensure that those dependencies exist when your plugin is loaded into Terraria.
 
 ### Major Drawbacks
-* If the signature of a method changes that's defined in Terraria, TTPlugins, or any reference your plugin has, and your plugin directly uses that method, you will need to recompile your plugin with updated references. For example, if a Terraria update adds new parameters to a method that your directly plugin uses, you must reference the updated Terraria assembly, potentially revise your code, and recompile your plugin. This is an unlikely possibility, but can certainly happen.
+* Convenience. Terraria Tweaker 2's ability to compile your plugin on-demand provides a simpler workflow, which may suit simpler plugins. Getting all of Visual Studio up and running just to change one line of code can be obnoxious.
+* If the signature is extended for a method your plugin uses that lives inside Terraria, TTPlugins, or any other assembly your plugin references extended, you will need to recompile your plugin with updated references to target the newer assemblies. For example, if a Terraria update adds new parameter to `Item.New()` and your plugin uses that method, you must reference the updated Terraria assembly, potentially revise your code, and recompile your plugin. This is an unlikely possibility, but can happen.
 
 ## Should I precompile my plugin?
 This depends on your project and is up to you. However, consider the following:
