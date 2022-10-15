@@ -65,9 +65,9 @@ _This example plugin accesses `AppDomain.CurrentDomain` and thus violates Securi
 ![Step 3 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/securitycompliance/step3.png)
 
 ## Improving your plugin's Security Level compliance
-* If your plugin requires Reflection to work with private members in Terraria, consider using secure helper methods instead, as provided by the [`HHelpers`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/1dffc343-7d20-41a3-421a-6f02aa2332c6.htm) class. Refer to the [Top level helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-%E2%80%93-Top-level-helpers) article for more information. (Improves compliance with Security Level 4)
+* If your plugin requires Reflection to work with private members in Terraria, consider using secure helper methods instead, as provided by the [`HHelpers`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/T_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers.htm) class. Refer to the [Top level helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-%E2%80%93-Top-level-helpers) article for more information. (Improves compliance with Security Level 4)
 * Use [Persistent savedata](https://github.com/TiberiumFusion/TTPlugins/wiki/Using-persistent-savedata) to store data for plugin instead of deploying your own files. (Improves compliance with Security Level 3)
-* If you need to load embedded resources from your precompiled plugin assembly, use [`GetPluginAssemblyResourceBytes`](https://www.tiberiumfusion.com/product/ttplugins/reference/html/62250630-4657-5497-1ffb-c0c609ac4a3e.htm) instead of directly using `Stream`s. Refer to [Helpful inherited members]() for more information. (Improves compliance with Security Level 3)
+* If you need to load embedded resources from your precompiled plugin assembly, use [`GetPluginAssemblyResourceBytes`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HPlugin_GetPluginAssemblyResourceBytes.htm) instead of directly using `Stream`s. Refer to [Helpful inherited members]() for more information. (Improves compliance with Security Level 3)
 
 ### What if my plugin absolutely needs a low Security Level?
 
