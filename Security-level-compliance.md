@@ -58,7 +58,7 @@ Using Terraria Tweaker 2, you can test your plugin against all four Security Lev
 
 ![Step 2 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/securitycompliance/step2_new.png)
 
-_This example plugin accesses `AppDomain.CurrentDomain` and thus violates Security Level 2, but is otherwise compatible with Levels 1, 3, and 4. Even though this plugin does not violate any of the Level 3 or Level 4 specific tests, it will not run under Level 3 and Level 4 because each level includes the security restrictions of the levels below it._
+_This example plugin accesses `AppDomain.CurrentDomain` and thus violates Security Level 2, but is otherwise compliant with the level-specific requirements in Levels 1, 3, and 4. Even though this plugin does not violate any of the Level 3 or Level 4 specific requirements, it will not run under Level 3 and Level 4 because each level includes the security restrictions of the levels below it._
 
 ◆ If you are using Terraria Tweaker 2's included code editor, you can quickly test your plugin while you are writing code, using the **Test** button in the toolbar.
 
