@@ -2,17 +2,22 @@
 
 ***
 
-This section explains how to create a Visual Studio solution & project to compile your plugin and is intended for beginners. These steps are very basic, however, and can be translated to almost any .NET IDE.
+This section demonstrates how to set up a Visual Studio solution & project in order to compile your plugin. The steps below are shown with Visual Studio 2017; however, the process is extremely general and can be adapted to any IDE that is capable of compiling .NET Framework binaries.
 
 ***
 
+## Acquiring Visual Studio
+If you do not have Visual Studio, you can download† one of Visual Studio's Community editions from the [Visual Studio website](https://visualstudio.microsoft.com/). There are also various getting started materials on the Visual Studio website that are helpful for beginners.
+
+* VS 2017 is generally superior on all accounts and is highly recommended for this scenario. This wiki uses VS 2017 for all demonstrations.
+* Previous modern versions, including VS 2015, 2013, 2012, and 2010, will also suffice.
+* If using VS 2019, first install [this addon](https://marketplace.visualstudio.com/items?itemName=softworkz.SwitchProjectDialog) in order to fix the New Project dialog.
+* VS 2022 and worse are _never_ recommended.
+
+† **NOTE:** Recent changes from Microsoft have hidden the best versions of Visual Studio Community behind a pay wall. The creation of a Microsoft account, enrollment in the "Dev Essentials" program, and sale of your identity to Microsoft, pursuant to Microsoft's T&Cs, is required to surmount the pay wall before Microsoft will provide you with their download links to VS 2019 and older. If you consider the value of your identity to be greater than a download link, consider obtaining the download links from [a free source](https://stackoverflow.com/a/71498897/2489580).
 
 ## Creating a plugin project
-These steps are shown with Visual Studio 2017, but you can use any IDE you like, as long as it can compile .NET projects.
-
-If you do not have Visual Studio, you can download the Community edition from [the Visual Studio website](https://visualstudio.microsoft.com/). There are also various getting started materials on the Visual Studio website that are helpful for beginners.
-
-◆ Open the New Project wizard (File -> New -> Project) and pick the Class Library (.NET Framework) template. Enter a name & location for your plugin project, and choose a CLR 4 release of the .NET Framework to target. It is recommended to [target .NET 4.5.2](https://www.microsoft.com/en-us/download/details.aspx?id=42637), which is the version that TTPlugins is compiled against and is either present or superseded on most users' PCs. Click OK to create the solution and project.
+◆ Open the New Project wizard (File -> New -> Project) and pick the _Class Library (.NET Framework)_ template. Enter a name & location for your plugin project, and choose a CLR 4 release of the .NET Framework to target. It is highly recommended to [target .NET 4.5.2](https://www.microsoft.com/en-us/download/details.aspx?id=42637), which is the version that TTPlugins is compiled against and is either present or superseded on most users' PCs. Click OK to create the solution and project.
 
 ![Step 1 img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step1.png)
 
@@ -25,7 +30,7 @@ If you do not have Visual Studio, you can download the Community edition from [t
 ![Step 2c img](http://www.tiberiumfusion.com/product/ttplugins/githubres/wiki/articles/precompiling/step2c.png)
 
 **◆ IMPORTANT:**
-<br/>Depending on what types your plugin needs to be aware of, you will probably also need to add references to Terraria.exe itself and maybe some XNA assemblies. You can find Terraria.exe in your Terraria install folder, naturally. You can dig out the XNA assemblies from your computer's [GAC](https://docs.microsoft.com/en-us/dotnet/framework/app-domains/gac) or you can install the [XNA 4.0 Refresh SDK](https://www.microsoft.com/en-us/download/details.aspx?id=27599) and find the reference assemblies at `C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86`.
+<br/>Depending on what types your plugin needs to be aware of, you will probably also need to add references to Terraria.exe itself and maybe some XNA assemblies. You can find Terraria.exe in your Terraria install folder, naturally. You can dig out the XNA assemblies from your computer's [GAC](https://docs.microsoft.com/en-us/dotnet/framework/app-domains/gac), or you can install the [XNA 4.0 Refresh SDK](https://www.microsoft.com/en-us/download/details.aspx?id=27599) (recommended) and find the reference assemblies at `C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86`.
 
 ◆ Open the project properties and enter an assembly name and namespace for your project. If you are importing a plugin that you created in Terraria Tweaker 2, use the same name and namespace that's inside your plugin source code file(s).
 
