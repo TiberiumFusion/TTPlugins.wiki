@@ -34,7 +34,7 @@ This level restricts the most common ways of loading and executing unauthorized 
 * Disallows use of all types in the `System.CodeDom` namespace
 
 ### Level 3
-This is the default Security Level and restricts the most common ways of read/writing files and connecting to the internet. If your plugin legitimately needs to connect to the internet or manage files on the user's drives, you should explain exactly what your plugin is doing to the user.
+This is the default Security Level and restricts the most common ways of read/writing files and connecting to the internet. If your plugin legitimately needs to connect to the internet or manage files on the user's drives, you should explain to the user exactly what your plugin is doing, since it will require the user to drop to Security Level 2.
 * _Includes everything from Level 2_
 * Disallows use of most types in the `System.IO` namespace. `MemoryStream` is the only type allowed.
 * Disallows use of all types in the `System.Net` namespace
