@@ -66,7 +66,7 @@ _This example plugin accesses `AppDomain.CurrentDomain` and thus violates Securi
 
 ## Improving your plugin's Security Level compliance
 * If your plugin requires Reflection to work with private members in Terraria, consider using secure helper methods instead, as provided by the [`HHelpers`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/T_com_tiberiumfusion_ttplugins_HarmonyPlugins_HHelpers.htm) class. Refer to the [Top level helpers](https://github.com/TiberiumFusion/TTPlugins/wiki/Helper-methods-%E2%80%93-Top-level-helpers) article for more information. (Improves compliance with Security Level 4)
-* Use [Persistent savedata](https://github.com/TiberiumFusion/TTPlugins/wiki/Using-persistent-savedata) to store data for plugin instead of deploying your own files. (Improves compliance with Security Level 3)
+* Use [Persistent savedata](https://github.com/TiberiumFusion/TTPlugins/wiki/Using-persistent-savedata) to store savedata for your plugin, instead of deploying your own files. (Improves compliance with Security Level 3)
 * If you need to load embedded resources from your precompiled plugin assembly, use [`GetPluginAssemblyResourceBytes`](https://www.tiberiumfusion.com/product/ttplugins/reference/latest/html/M_com_tiberiumfusion_ttplugins_HarmonyPlugins_HPlugin_GetPluginAssemblyResourceBytes.htm) instead of directly using `Stream`s. Refer to [Helpful inherited members]() for more information. (Improves compliance with Security Level 3)
 
 ### What if my plugin absolutely needs a low Security Level?
